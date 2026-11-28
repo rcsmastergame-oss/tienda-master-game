@@ -195,7 +195,7 @@
                 RECARGAS Y CUENTAS <br><span class="bg-gradient-to-r from-amber-400 via-orange-500 to-yellow-300 bg-clip-text text-transparent drop-shadow-[0_2px_15px_rgba(245,158,11,0.25)]">100% AUTOMÁTICAS Y VIP</span>
             </h1>
             <p class="text-slate-300 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium leading-relaxed px-2">
-                Procesa tus pagos de forma blindada, recibe atención prioritaria en Venezuela y obtén tus diamantes, saldo o servicios de entretenimiento de forma inmediata[cite: 2].
+                Procesa tus pagos de forma blindada, recibe atención prioritaria en Venezuela y obtén tus diamantes, saldo o servicios de entretenimiento de forma inmediata.
             </p>
         </div>
 
@@ -759,7 +759,7 @@
                 <span class="text-[11px] text-slate-400 font-bold">Venezuela</span>
             </div>
             &copy; 2026 MASTER GAME. Todos los derechos reservados. <br>
-            <span class="text-[10px] text-slate-600 mt-1 block">Términos, condiciones y marcas comerciales registradas son propiedad de sus respectivos dueños. Operando de forma segura[cite: 2].</span>
+            <span class="text-[10px] text-slate-600 mt-1 block">Términos, condiciones y marcas comerciales registradas son propiedad de sus respectivos dueños. Operando de forma segura.</span>
         </div>
     </footer>
 
@@ -1318,7 +1318,7 @@
     <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
     import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-    import { getFirestore, doc, getDoc, setDoc, collection, addDoc, query, where, onSnapshot, writeBatch, increment } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+    import { initializeFirestore, doc, getDoc, setDoc, collection, addDoc, query, where, onSnapshot, writeBatch, increment } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
     /* ====== 1) PEGA AQUÍ LA CONFIGURACIÓN DE TU PROYECTO FIREBASE ====== */
     const FIREBASE_CONFIG = { apiKey: "AIzaSyBPJ6vO1UJCXXJPZWls1bOGjHcGeioZpQc", authDomain: "mastergame-23b72.firebaseapp.com", projectId: "mastergame-23b72", appId: "1:742594853545:web:1f0952dd0ce0484767c7b8" };
@@ -1342,7 +1342,7 @@
     const COLORS = ['#f59e0b','#ea580c','#10b981','#3b82f6','#8b5cf6','#ec4899','#14b8a6','#eab308','#ef4444','#6366f1'];
     
     const configured = !FIREBASE_CONFIG.apiKey.startsWith("PEGA");
-    let auth, db; if (configured) { const app = initializeApp(FIREBASE_CONFIG); auth = getAuth(app); db = getFirestore(app); }
+    let auth, db; if (configured) { const app = initializeApp(FIREBASE_CONFIG); auth = getAuth(app); db = initializeFirestore(app, { experimentalForceLongPolling: true, useFetchStreams: false }); }
     let cur = null, recs = [], prizes = [], spinsLog = [], pending = [], unsubs = [], isAdmin = false, busy = false;
     const swalCfg = { customClass: { popup: 'swal2-popup-gaming', title: 'swal2-title-gaming', confirmButton: 'swal2-confirm-gaming' } };
     const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1357,8 +1357,13 @@
     window.getUser = () => cur;
     window.openAuth = async () => {
         if (!configured) return Swal.fire({ title: 'Falta configurar Firebase', text: 'Pega tu configuración de Firebase en el código (FIREBASE_CONFIG).', icon: 'warning', ...swalCfg });
+        if (/FBAN|FBAV|Instagram|TikTok|Snapchat|Line\//i.test(navigator.userAgent)) return Swal.fire({ title: 'Ábrelo en tu navegador', text: 'Google no permite iniciar sesión desde el navegador interno de esta app. Abre rcsmastergame.com en Chrome o Safari.', icon: 'info', ...swalCfg });
         try { await signInWithPopup(auth, new GoogleAuthProvider()); }
-        catch (e) { if (e.code !== 'auth/popup-closed-by-user') Swal.fire({ text: 'No se pudo iniciar sesión con Google. Revisa que tu dominio esté autorizado en Firebase.', icon: 'error', ...swalCfg }); }
+        catch (e) {
+            if (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request') return;
+            const hint = { 'auth/network-request-failed': 'Tu conexión no logra comunicarse con Google. Prueba con otra red (datos móviles o WiFi), desactiva el ahorro de datos o cambia el DNS privado del teléfono.', 'auth/popup-blocked': 'Tu navegador bloqueó la ventana de Google. Permite las ventanas emergentes para esta página e inténtalo otra vez.', 'auth/unauthorized-domain': 'Este dominio no está autorizado en Firebase.', 'auth/operation-not-allowed': 'El inicio con Google no está activado en Firebase.' }[e.code] || 'No se pudo iniciar sesión con Google.';
+            Swal.fire({ title: 'No se pudo ingresar', html: `${hint}<br><small style="opacity:.6">Código: ${esc(e.code || e.message)}</small>`, icon: 'error', ...swalCfg });
+        }
     };
     window.openAccount = () => { if (!cur) return window.openAuth(); renderAccount(); showSection('account-view'); };
     window.logout = () => signOut(auth).then(() => showSection('home-view'));
@@ -1368,7 +1373,10 @@
         isAdmin = !!user && ADMINS.map(x => x.toLowerCase()).includes((user.email || '').toLowerCase());
         if (user) {
             const ref = doc(db, 'users', user.uid);
-            if (!(await getDoc(ref)).exists()) await setDoc(ref, { name: user.displayName || user.email.split('@')[0], email: user.email, credits: 0, spins: 0, creado: Date.now() });
+            try {
+                const snap = await Promise.race([getDoc(ref), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 20000))]);
+                if (!snap.exists()) await setDoc(ref, { name: user.displayName || user.email.split('@')[0], email: user.email, credits: 0, spins: 0, creado: Date.now() });
+            } catch (e) { Swal.fire({ title: 'Conexión lenta', text: 'Iniciaste sesión, pero el servidor tarda en responder. Revisa tu conexión y recarga la página.', icon: 'warning', ...swalCfg }); }
             const mine = c => query(collection(db, c), where('uid', '==', user.uid));
             const list = (c, set) => unsubs.push(onSnapshot(mine(c), s => { set(s.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => b.fecha - a.fecha)); refreshUI(); }));
             unsubs.push(onSnapshot(ref, s => { cur = { uid: user.uid, ...s.data() }; refreshUI(); }));
