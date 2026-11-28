@@ -165,6 +165,7 @@
             </a>
             
             <div class="flex items-center gap-2 md:gap-3">
+                <button id="hdr-account" onclick="openAccount()" class="border border-amber-500/40 bg-amber-500/10 text-amber-400 text-[10px] md:text-[11px] px-3.5 py-1.5 rounded-full font-black uppercase tracking-wider hover:bg-amber-500/20 transition"><i class="fa-solid fa-user-plus"></i> Ingresar</button>
                 <div class="hidden sm:flex items-center gap-1.5 border border-slate-800 text-[10px] px-3.5 py-1.5 rounded-full font-extrabold bg-slate-900/50 text-slate-300 uppercase tracking-wider">
                     <span class="text-amber-400">⭐</span> 5.0 <span class="text-slate-500 font-normal">|</span> 1.4k+ Órdenes
                 </div>
@@ -211,6 +212,26 @@
                     <div id="live-feed-text" class="text-xs font-bold text-slate-200 transition-all duration-500 transform translate-y-0 opacity-100 truncate">
                         Buscando últimas transacciones de pago en los servidores...
                     </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BANNER TORNEO FREE FIRE -->
+        <div class="max-w-4xl mx-auto mb-14 rounded-3xl overflow-hidden relative border border-amber-500/30 bg-gradient-to-r from-slate-950 via-amber-950/40 to-slate-950 shadow-[0_0_40px_rgba(245,158,11,0.15)]">
+            <div class="absolute -right-10 -top-10 w-56 h-56 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative p-6 md:p-8 flex flex-col md:flex-row items-center gap-5 md:gap-8 text-center md:text-left">
+                <div class="text-5xl md:text-6xl">🏆</div>
+                <div class="flex-1">
+                    <div class="text-[10px] font-black tracking-widest uppercase text-amber-400 mb-1">Torneo Free Fire MASTER GAME</div>
+                    <h3 class="text-xl md:text-3xl font-black uppercase leading-tight">Recarga este mes y <span class="text-amber-400">participas</span></h3>
+                    <p class="text-slate-300 text-xs md:text-sm mt-2 font-medium">El ganador se lleva <b class="text-white">1.000 💎 diamantes de Free Fire</b>. El torneo es <b class="text-white">una vez al mes</b>: si tienes al menos 1 recarga <b class="text-white">confirmada</b> durante el mes, tienes tu entrada. Al comenzar un nuevo mes la entrada se reinicia y debes recargar de nuevo. Además, cada recarga te da <b class="text-white">1 giro gratis</b> en la Ruleta de Créditos.</p>
+                </div>
+                <div class="flex flex-col gap-2 w-full md:w-auto">
+                    <div class="bg-slate-950/70 border border-slate-800 rounded-2xl px-5 py-3">
+                        <div id="banner-month" class="text-[9px] font-black uppercase tracking-widest text-slate-500">Tu entrada</div>
+                        <div id="banner-entries" class="text-2xl font-black text-amber-400">—</div>
+                    </div>
+                    <button onclick="openAccount()" class="bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-black uppercase text-[11px] tracking-wider px-5 py-3 rounded-xl hover:scale-[1.02] transition">Mi cuenta y ruletas</button>
                 </div>
             </div>
         </div>
@@ -652,6 +673,84 @@
     </section>
 
     <!-- Pie de página Institucional -->
+    <!-- ===== VISTA MI CUENTA ===== -->
+    <section id="account-view" class="container mx-auto px-4 py-8 max-w-5xl hidden relative z-10">
+        <button onclick="showSection('home-view')" class="text-xs font-black uppercase tracking-wider text-slate-400 hover:text-amber-400 mb-6"><i class="fa-solid fa-arrow-left mr-2"></i>Volver al inicio</button>
+
+        <div class="glass-panel rounded-3xl p-5 md:p-7 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+                <div class="text-[10px] font-black uppercase tracking-widest text-slate-500">Mi cuenta</div>
+                <div id="acc-name" class="text-xl md:text-2xl font-black uppercase">—</div>
+                <div id="acc-email" class="text-xs text-slate-400 font-medium">—</div>
+            </div>
+            <div class="grid grid-cols-4 gap-2 md:gap-3 text-center">
+                <div class="bg-slate-950/70 border border-slate-800 rounded-2xl px-3 py-2.5"><div class="text-[8px] md:text-[9px] font-black uppercase text-slate-500">Créditos</div><div id="acc-credits" class="text-lg md:text-xl font-black text-amber-400">0</div></div>
+                <div class="bg-slate-950/70 border border-slate-800 rounded-2xl px-3 py-2.5"><div class="text-[8px] md:text-[9px] font-black uppercase text-slate-500">Giros</div><div id="acc-spins" class="text-lg md:text-xl font-black text-emerald-400">0</div></div>
+                <div class="bg-slate-950/70 border border-slate-800 rounded-2xl px-3 py-2.5"><div class="text-[8px] md:text-[9px] font-black uppercase text-slate-500">Recargas</div><div id="acc-recharges" class="text-lg md:text-xl font-black text-white">0</div></div>
+                <div class="bg-slate-950/70 border border-slate-800 rounded-2xl px-3 py-2.5"><div class="text-[8px] md:text-[9px] font-black uppercase text-slate-500">Torneo</div><div id="acc-entries" class="text-sm md:text-base font-black text-orange-400 leading-7">—</div></div>
+            </div>
+            <button id="btn-admin" onclick="showSection('admin-view')" class="hidden text-[11px] font-black uppercase tracking-wider text-amber-400 border border-amber-500/40 rounded-xl px-4 py-2">Panel admin</button>
+            <button onclick="logout()" class="text-[11px] font-black uppercase tracking-wider text-slate-400 hover:text-red-400 border border-slate-800 rounded-xl px-4 py-2">Cerrar sesión</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+            <!-- Ruleta normal -->
+            <div class="glass-panel rounded-3xl p-5 md:p-7 text-center">
+                <h3 class="font-black uppercase tracking-wider text-base">🎡 Ruleta de Créditos</h3>
+                <p class="text-xs text-slate-400 mb-4 font-medium">1 giro gratis por cada recarga. Ganas de 1 a 10 créditos.</p>
+                <div class="relative mx-auto" style="width:300px;max-width:100%">
+                    <div class="absolute left-1/2 -top-2 -translate-x-1/2 z-10 text-2xl text-amber-400 drop-shadow">▼</div>
+                    <canvas id="wheel-normal" width="300" height="300" style="width:100%;height:auto;transition:transform 5s cubic-bezier(.12,.7,.1,1)"></canvas>
+                </div>
+                <button id="btn-spin-normal" onclick="spinNormal()" class="mt-5 w-full bg-gradient-to-r from-emerald-500 to-teal-500 text-slate-950 font-black uppercase tracking-wider text-xs py-3.5 rounded-xl disabled:opacity-40">Girar (<span id="spins-left">0</span> disponibles)</button>
+                <details class="mt-4 text-left text-[11px] text-slate-400"><summary class="cursor-pointer font-black uppercase tracking-wider text-slate-300">Ver probabilidades</summary><div id="odds-normal" class="mt-2 space-y-1"></div></details>
+            </div>
+            <!-- Ruleta premium -->
+            <div class="glass-panel rounded-3xl p-5 md:p-7 text-center border-amber-500/30">
+                <h3 class="font-black uppercase tracking-wider text-base">💎 Ruleta Premium</h3>
+                <p class="text-xs text-slate-400 mb-4 font-medium">Cuesta <b class="text-amber-400">100 créditos</b> por giro. Premios en diamantes de Free Fire.</p>
+                <div class="relative mx-auto" style="width:300px;max-width:100%">
+                    <div class="absolute left-1/2 -top-2 -translate-x-1/2 z-10 text-2xl text-amber-400 drop-shadow">▼</div>
+                    <canvas id="wheel-premium" width="300" height="300" style="width:100%;height:auto;transition:transform 5s cubic-bezier(.12,.7,.1,1)"></canvas>
+                </div>
+                <div class="mt-4 h-2 bg-slate-900 rounded-full overflow-hidden"><div id="credit-bar" class="h-full bg-gradient-to-r from-amber-500 to-orange-500" style="width:0%"></div></div>
+                <div id="credit-bar-text" class="text-[10px] font-bold text-slate-500 mt-1 uppercase tracking-wider">0 / 100 créditos</div>
+                <button id="btn-spin-premium" onclick="spinPremium()" class="mt-3 w-full bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-black uppercase tracking-wider text-xs py-3.5 rounded-xl disabled:opacity-40">Canjear 100 créditos y girar</button>
+                <details class="mt-4 text-left text-[11px] text-slate-400"><summary class="cursor-pointer font-black uppercase tracking-wider text-slate-300">Ver probabilidades</summary><div id="odds-premium" class="mt-2 space-y-1"></div></details>
+            </div>
+        </div>
+
+        <!-- Premios pendientes -->
+        <div class="glass-panel rounded-3xl p-5 md:p-7 mb-6">
+            <h3 class="font-black uppercase tracking-wider text-base mb-4">🎁 Mis premios</h3>
+            <div id="prizes-list" class="space-y-2 text-sm"></div>
+        </div>
+
+        <!-- Historial -->
+        <div class="glass-panel rounded-3xl p-5 md:p-7">
+            <h3 class="font-black uppercase tracking-wider text-base mb-4">📜 Historial de recargas</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-xs text-left">
+                    <thead class="text-[10px] uppercase tracking-wider text-slate-500"><tr><th class="py-2 pr-3">Fecha</th><th class="pr-3">Juego</th><th class="pr-3">Paquete</th><th class="pr-3">ID</th><th class="pr-3">Monto</th><th class="pr-3">Ref.</th><th>Estado</th></tr></thead>
+                    <tbody id="history-body" class="text-slate-200 font-medium"></tbody>
+                </table>
+            </div>
+            <div id="history-empty" class="text-xs text-slate-500 font-bold text-center py-6 hidden">Aún no tienes recargas. ¡Haz tu primera y gana un giro gratis!</div>
+            <h3 class="font-black uppercase tracking-wider text-base mt-8 mb-4">🎰 Historial de giros</h3>
+            <div id="spins-log" class="space-y-1.5 text-xs text-slate-300"></div>
+        </div>
+    </section>
+
+    <section id="admin-view" class="container mx-auto px-4 py-8 max-w-5xl hidden relative z-10">
+        <button onclick="openAccount()" class="text-xs font-black uppercase tracking-wider text-slate-400 hover:text-amber-400 mb-6"><i class="fa-solid fa-arrow-left mr-2"></i>Mi cuenta</button>
+        <div class="glass-panel rounded-3xl p-5 md:p-7">
+            <h3 class="font-black uppercase tracking-wider text-base mb-1">🛠️ Recargas pendientes</h3>
+            <p class="text-xs text-slate-400 mb-4">Verifica el pago y pulsa Confirmar: el cliente recibe su giro y su entrada al torneo del mes.</p>
+            <div class="overflow-x-auto"><table class="w-full text-xs text-left"><thead class="text-[10px] uppercase text-slate-500"><tr><th class="py-2 pr-3">Fecha</th><th class="pr-3">Correo</th><th class="pr-3">Juego / paquete</th><th class="pr-3">ID</th><th class="pr-3">USD</th><th class="pr-3">Ref.</th><th></th></tr></thead><tbody id="admin-body"></tbody></table></div>
+            <div id="admin-empty" class="text-xs text-slate-500 font-bold text-center py-6 hidden">No hay recargas pendientes.</div>
+        </div>
+    </section>
+
     <footer class="w-full text-center py-10 text-xs text-slate-500 font-medium mt-20 border-t border-slate-900 bg-slate-950/40">
         <div class="container mx-auto px-4 max-w-6xl">
             <div class="flex items-center justify-center gap-2 mb-3">
@@ -757,8 +856,7 @@
         window.addEventListener('DOMContentLoaded', actualizarFeedEnVivo);
 
         function showSection(id) {
-            document.getElementById('home-view').classList.add('hidden');
-            document.getElementById('form-view').classList.add('hidden');
+            ['home-view','form-view','account-view','admin-view'].forEach(v => document.getElementById(v).classList.add('hidden'));
             document.getElementById(id).classList.remove('hidden');
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
@@ -1084,6 +1182,10 @@
         }
 
         async function submitRecharge() {
+            if (typeof getUser === 'function' && !getUser()) {
+                Swal.fire({ title: 'Inicia sesión', text: 'Crea tu cuenta con tu correo para guardar tu historial y ganar giros, créditos y entradas al torneo.', icon: 'info', confirmButtonText: 'Registrarme / Ingresar', ...{ customClass: { popup: 'swal2-popup-gaming', title: 'swal2-title-gaming', confirmButton: 'swal2-confirm-gaming' } } }).then(() => openAuth());
+                return;
+            }
             const paymentRef = document.getElementById('payment_ref').value.trim();
             const tasaValue = parseFloat(document.getElementById('tasa_cambio').value) || 0;
             const submitBtn = document.getElementById('submit-btn');
@@ -1135,6 +1237,7 @@
                     customClass: { popup: 'swal2-popup-gaming', title: 'swal2-title-gaming', confirmButton: 'swal2-confirm-gaming' }
                 }).then(() => {
                     window.open(`https://wa.me/584145956693?text=${msjWhatsApp}`, '_blank');
+                    registerRecharge({ juego: nombreServicio, paquete: selectedPackageName, playerId: accountUser || playerWhatsappCred, usd: precioFinalUSD, ref: paymentRef });
                     document.getElementById('recharge-form').reset();
                     showSection('home-view');
                 });
@@ -1170,6 +1273,10 @@
                 id_jugador: playerId,
                 nickname_api: nombreJugadorValidado, 
                 whatsapp_cliente: String(playerWhatsapp), 
+                correo_cuenta: (getUser() || {}).email || '',
+                entrada_torneo: new Date().toISOString().slice(0, 7),
+                giro_gratis: 1,
+                
                 paquete: selectedPackageName,
                 monto_base_usd: selectedPackagePriceUSD,
                 monto_total_usd: Number(precioFinalUSD.toFixed(2)),
@@ -1188,12 +1295,7 @@
             })
             .then(response => {
                 if(response.ok) {
-                    Swal.fire({
-                        title: '¡Reporte Enviado!',
-                        html: `🔒 Datos verificados correctamente.<br><br>Los fondos están en proceso de validación automática. Tu pedido se acreditará en breve.`,
-                        icon: 'success',
-                        customClass: { popup: 'swal2-popup-gaming', title: 'swal2-title-gaming', confirmButton: 'swal2-confirm-gaming' }
-                    });
+                    registerRecharge({ juego: nombreJuegoPayload, paquete: selectedPackageName, playerId: playerId, usd: precioFinalUSD, ref: paymentRef });
                     document.getElementById('recharge-form').reset();
                     document.getElementById('live-api-status').className = "hidden";
                     showSection('home-view');
@@ -1211,5 +1313,232 @@
             });
         }
     </script>
+
+    <!-- Cuentas con Google, recargas pendientes/confirmadas y ruletas (Firebase) -->
+    <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc, collection, addDoc, query, where, onSnapshot, writeBatch, increment } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    /* ====== 1) PEGA AQUÍ LA CONFIGURACIÓN DE TU PROYECTO FIREBASE ====== */
+    const FIREBASE_CONFIG = { apiKey: "AIzaSyBPJ6vO1UJCXXJPZWls1bOGjHcGeioZpQc", authDomain: "mastergame-23b72.firebaseapp.com", projectId: "mastergame-23b72", appId: "1:742594853545:web:1f0952dd0ce0484767c7b8" };
+    /* ====== 2) CORREO(S) DE GMAIL QUE SERÁN ADMINISTRADORES ====== */
+    const ADMINS = ["rcsmastergame@gmail.com"];
+
+    const MG_WA = "584145956693";
+    const MG = {
+        WHATSAPP: "584145956693",
+        COSTO_PREMIUM: 100,
+        // peso = probabilidad relativa. Las probabilidades reales se muestran a los usuarios automáticamente.
+        RULETA_NORMAL: [
+            { v: 1, peso: 55 }, { v: 2, peso: 40 }, { v: 3, peso: 2 }, { v: 4, peso: 1 }, { v: 5, peso: 0.6 },
+            { v: 6, peso: 0.4 }, { v: 7, peso: 0.4 }, { v: 8, peso: 0.3 }, { v: 9, peso: 0.2 }, { v: 10, peso: 0.1 }
+        ],
+        RULETA_PREMIUM: [
+            { v: 100, peso: 60 }, { v: 200, peso: 30 }, { v: 300, peso: 9.5 },
+            { v: 500, peso: 0.3 }, { v: 1000, peso: 0.15 }, { v: 5000, peso: 0.05 }
+        ]
+    };
+    const COLORS = ['#f59e0b','#ea580c','#10b981','#3b82f6','#8b5cf6','#ec4899','#14b8a6','#eab308','#ef4444','#6366f1'];
+    
+    const configured = !FIREBASE_CONFIG.apiKey.startsWith("PEGA");
+    let auth, db; if (configured) { const app = initializeApp(FIREBASE_CONFIG); auth = getAuth(app); db = getFirestore(app); }
+    let cur = null, recs = [], prizes = [], spinsLog = [], pending = [], unsubs = [], isAdmin = false, busy = false;
+    const swalCfg = { customClass: { popup: 'swal2-popup-gaming', title: 'swal2-title-gaming', confirmButton: 'swal2-confirm-gaming' } };
+    const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const fmt = d => new Date(d).toLocaleString('es-VE', { dateStyle: 'short', timeStyle: 'short' });
+    const monthKey = d => { const x = new Date(d); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0'); };
+    const monthName = () => new Date().toLocaleString('es-VE', { month: 'long', year: 'numeric' });
+    const confirmadas = () => recs.filter(r => r.estado === 'Confirmada');
+    const torneoActivo = () => confirmadas().some(r => monthKey(r.confirmada) === monthKey(Date.now()));
+    const badge = e => `<span class="font-black ${e === 'Confirmada' ? 'text-emerald-400' : e === 'Rechazada' ? 'text-red-400' : 'text-amber-400'}">${e === 'Pendiente' ? '⏳ Pendiente' : e === 'Confirmada' ? '✅ Confirmada' : '❌ ' + esc(e)}</span>`;
+
+    /* ====== AUTH CON GOOGLE ====== */
+    window.getUser = () => cur;
+    window.openAuth = async () => {
+        if (!configured) return Swal.fire({ title: 'Falta configurar Firebase', text: 'Pega tu configuración de Firebase en el código (FIREBASE_CONFIG).', icon: 'warning', ...swalCfg });
+        try { await signInWithPopup(auth, new GoogleAuthProvider()); }
+        catch (e) { if (e.code !== 'auth/popup-closed-by-user') Swal.fire({ text: 'No se pudo iniciar sesión con Google. Revisa que tu dominio esté autorizado en Firebase.', icon: 'error', ...swalCfg }); }
+    };
+    window.openAccount = () => { if (!cur) return window.openAuth(); renderAccount(); showSection('account-view'); };
+    window.logout = () => signOut(auth).then(() => showSection('home-view'));
+
+    if (configured) onAuthStateChanged(auth, async user => {
+        unsubs.forEach(f => f()); unsubs = []; cur = null; recs = []; prizes = []; spinsLog = []; pending = [];
+        isAdmin = !!user && ADMINS.map(x => x.toLowerCase()).includes((user.email || '').toLowerCase());
+        if (user) {
+            const ref = doc(db, 'users', user.uid);
+            if (!(await getDoc(ref)).exists()) await setDoc(ref, { name: user.displayName || user.email.split('@')[0], email: user.email, credits: 0, spins: 0, creado: Date.now() });
+            const mine = c => query(collection(db, c), where('uid', '==', user.uid));
+            const list = (c, set) => unsubs.push(onSnapshot(mine(c), s => { set(s.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => b.fecha - a.fecha)); refreshUI(); }));
+            unsubs.push(onSnapshot(ref, s => { cur = { uid: user.uid, ...s.data() }; refreshUI(); }));
+            list('recharges', x => recs = x); list('prizes', x => prizes = x); list('spins', x => spinsLog = x);
+            if (isAdmin) unsubs.push(onSnapshot(query(collection(db, 'recharges'), where('estado', '==', 'Pendiente')), s => { pending = s.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => a.fecha - b.fecha); renderAdmin(); }));
+        } else refreshUI();
+    }); else window.addEventListener('DOMContentLoaded', refreshUI);
+
+    /* ====== RECARGAS: nacen PENDIENTES ====== */
+    window.registerRecharge = async info => {
+        if (!cur) return;
+        await addDoc(collection(db, 'recharges'), { uid: cur.uid, email: cur.email, juego: info.juego, paquete: info.paquete, playerId: String(info.playerId || '—'), usd: Number(info.usd), ref: String(info.ref), estado: 'Pendiente', fecha: Date.now() });
+        Swal.fire({ title: '¡Recarga reportada!', html: 'Quedó <b>⏳ Pendiente</b>. Cuando verifiquemos tu pago pasará a <b>✅ Confirmada</b> y recibirás tu <b>giro gratis</b> y tu entrada al torneo del mes.', icon: 'success', confirmButtonText: 'Ver mi panel', ...swalCfg }).then(() => openAccount());
+    };
+
+    /* ====== PANEL ADMIN ====== */
+    function renderAdmin() {
+        document.getElementById('admin-body').innerHTML = pending.map(r => `<tr class="border-t border-slate-900"><td class="py-2 pr-3 whitespace-nowrap">${fmt(r.fecha)}</td><td class="pr-3">${esc(r.email)}</td><td class="pr-3">${esc(r.juego)} • ${esc(r.paquete)}</td><td class="pr-3">${esc(r.playerId)}</td><td class="pr-3">$${r.usd.toFixed(2)}</td><td class="pr-3">${esc(r.ref)}</td><td class="whitespace-nowrap"><button onclick="setRecharge('${r.id}',true)" class="bg-emerald-500 text-slate-950 font-black text-[10px] uppercase px-3 py-1.5 rounded-lg mr-1">Confirmar</button><button onclick="setRecharge('${r.id}',false)" class="bg-red-500/80 text-white font-black text-[10px] uppercase px-3 py-1.5 rounded-lg">Rechazar</button></td></tr>`).join('');
+        document.getElementById('admin-empty').classList.toggle('hidden', pending.length > 0);
+    }
+    window.setRecharge = async (id, ok) => {
+        const r = pending.find(x => x.id === id); if (!r) return;
+        const b = writeBatch(db);
+        b.update(doc(db, 'recharges', id), ok ? { estado: 'Confirmada', confirmada: Date.now() } : { estado: 'Rechazada' });
+        if (ok) b.update(doc(db, 'users', r.uid), { spins: increment(1) });
+        try { await b.commit(); } catch (e) { Swal.fire({ text: 'Error: ' + e.message, icon: 'error', ...swalCfg }); }
+    };
+
+    /* ====== UI ====== */
+    function refreshUI() {
+        if (busy) return;
+        const btn = document.getElementById('hdr-account');
+        btn.innerHTML = cur ? `<i class="fa-solid fa-user"></i> ${esc(cur.name).slice(0, 12)} <span class="text-amber-400">• ${cur.credits} cr</span>` : `<i class="fa-brands fa-google"></i> Ingresar con Google`;
+        document.getElementById('banner-entries').innerHTML = !cur ? 'Inicia sesión' : torneoActivo() ? '<span class="text-emerald-400">✅ Participas</span>' : '<span class="text-red-400">❌ Sin entrada</span>';
+        document.getElementById('banner-month').innerText = 'Torneo de ' + monthName();
+        document.getElementById('btn-admin').classList.toggle('hidden', !isAdmin);
+        if (cur && !document.getElementById('account-view').classList.contains('hidden')) renderAccount();
+    }
+    function renderAccount() {
+        if (!cur) return; const $ = id => document.getElementById(id);
+        $('acc-name').innerText = cur.name; $('acc-email').innerText = cur.email;
+        $('acc-credits').innerText = cur.credits; $('acc-spins').innerText = cur.spins; $('spins-left').innerText = cur.spins;
+        $('acc-recharges').innerText = confirmadas().length; $('acc-entries').innerText = torneoActivo() ? '✅ Activo' : '❌ Recarga';
+        $('btn-spin-normal').disabled = cur.spins < 1;
+        $('credit-bar').style.width = Math.min(100, cur.credits / MG.COSTO_PREMIUM * 100) + '%';
+        $('credit-bar-text').innerText = `${cur.credits} / ${MG.COSTO_PREMIUM} créditos`;
+        $('btn-spin-premium').disabled = cur.credits < MG.COSTO_PREMIUM;
+        $('history-body').innerHTML = recs.map(r => `<tr class="border-t border-slate-900"><td class="py-2 pr-3 whitespace-nowrap">${fmt(r.fecha)}</td><td class="pr-3">${esc(r.juego)}</td><td class="pr-3">${esc(r.paquete)}</td><td class="pr-3">${esc(r.playerId)}</td><td class="pr-3 whitespace-nowrap">$${r.usd.toFixed(2)}</td><td class="pr-3">${esc(r.ref)}</td><td>${badge(r.estado)}</td></tr>`).join('');
+        $('history-empty').classList.toggle('hidden', recs.length > 0);
+        $('spins-log').innerHTML = spinsLog.length ? spinsLog.slice(0, 30).map(s => `<div class="flex justify-between border-b border-slate-900 py-1.5"><span>${fmt(s.fecha)} • ${s.tipo === 'premium' ? '💎 Premium' : '🎡 Normal'}</span><b class="${s.tipo === 'premium' ? 'text-amber-400' : 'text-emerald-400'}">${esc(s.texto)}</b></div>`).join('') : '<div class="text-slate-500 font-bold">Sin giros todavía.</div>';
+        $('prizes-list').innerHTML = prizes.length ? prizes.map(p => `<div class="flex flex-wrap items-center justify-between gap-2 bg-slate-950/60 border border-slate-800 rounded-xl px-4 py-3"><div><b class="text-amber-400">${p.v.toLocaleString('es-VE')} 💎 diamantes</b><div class="text-[10px] text-slate-500">${fmt(p.fecha)} • ${esc(p.estado)}</div></div>${p.estado === 'Pendiente de entrega' ? `<button onclick="claimPrize('${p.id}')" class="bg-emerald-500 text-slate-950 text-[10px] font-black uppercase tracking-wider px-4 py-2 rounded-lg">Reclamar por WhatsApp</button>` : ''}</div>`).join('') : '<div class="text-xs text-slate-500 font-bold">Aún no tienes premios. ¡Junta 100 créditos y gira la Ruleta Premium!</div>';
+    }
+    window.claimPrize = id => {
+        const p = prizes.find(x => x.id === id); if (!p) return;
+        const last = recs.find(r => /free fire/i.test(r.juego));
+        window.open(`https://wa.me/${MG_WA}?text=${encodeURIComponent(`¡Hola MASTER GAME! 🎉 Gané ${p.v} diamantes en la Ruleta Premium.\n📧 Correo: ${cur.email}\n🆔 ID Free Fire: ${last ? last.playerId : '(indicaré mi ID)'}\n🎫 Premio: ${p.id}`)}`, '_blank');
+    };
+
+    /* ====== RULETAS ====== */
+    /* ============ RULETAS ============ */
+    const rot = { normal: 0, premium: 0 };
+    function totalPeso(list) { return list.reduce((a, b) => a + b.peso, 0); }
+    function pick(list) {
+        const buf = new Uint32Array(1); crypto.getRandomValues(buf);
+        let r = (buf[0] / 4294967296) * totalPeso(list);
+        for (let i = 0; i < list.length; i++) { r -= list[i].peso; if (r < 0) return i; }
+        return list.length - 1;
+    }
+    function drawWheel(id, list, label) {
+        const c = document.getElementById(id), x = c.getContext('2d'), n = list.length, seg = 2 * Math.PI / n, R = c.width / 2;
+        x.clearRect(0, 0, c.width, c.height);
+        list.forEach((it, i) => {
+            const a0 = -Math.PI / 2 + i * seg;
+            x.beginPath(); x.moveTo(R, R); x.arc(R, R, R - 4, a0, a0 + seg); x.closePath();
+            x.fillStyle = COLORS[i % COLORS.length]; x.fill(); x.strokeStyle = '#020617'; x.lineWidth = 3; x.stroke();
+            x.save(); x.translate(R, R); x.rotate(a0 + seg / 2); x.textAlign = 'right'; x.fillStyle = '#020617';
+            x.font = '900 18px Plus Jakarta Sans, sans-serif'; x.fillText(label(it), R - 22, 6); x.restore();
+        });
+        x.beginPath(); x.arc(R, R, 22, 0, 7); x.fillStyle = '#020617'; x.fill(); x.strokeStyle = '#f59e0b'; x.lineWidth = 4; x.stroke();
+    }
+    function animateTo(which, idx, n) {
+        const c = document.getElementById('wheel-' + which), seg = 360 / n;
+        const jitter = (Math.random() - 0.5) * seg * 0.6;
+        const target = (360 - (idx + 0.5) * seg + jitter + 360) % 360;
+        const cur = rot[which] % 360;
+        rot[which] += 360 * 6 + ((target - cur) + 360) % 360;
+        c.style.transform = `rotate(${rot[which]}deg)`;
+    }
+    function renderOdds() {
+        const f = (list, unit) => { const t = totalPeso(list); return list.map(i => `<div class="flex justify-between"><span>${i.v.toLocaleString('es-VE')} ${unit}</span><b>${(i.peso / t * 100).toFixed(2)}%</b></div>`).join(''); };
+        document.getElementById('odds-normal').innerHTML = f(MG.RULETA_NORMAL, 'créditos');
+        document.getElementById('odds-premium').innerHTML = f(MG.RULETA_PREMIUM, '💎');
+    }
+
+    async function commitSpin(b) { try { await b.commit(); return true; } catch (e) { busy = false; Swal.fire({ text: 'No se pudo registrar el giro: ' + e.message, icon: 'error', ...swalCfg }); return false; } }
+    window.spinNormal = async () => {
+        if (!cur || busy || cur.spins < 1) return; busy = true;
+        const idx = pick(MG.RULETA_NORMAL), v = MG.RULETA_NORMAL[idx].v, b = writeBatch(db);
+        b.update(doc(db, 'users', cur.uid), { spins: increment(-1), credits: increment(v) });
+        b.set(doc(collection(db, 'spins')), { uid: cur.uid, tipo: 'normal', texto: `+${v} crédito${v > 1 ? 's' : ''}`, fecha: Date.now() });
+        if (!(await commitSpin(b))) return;
+        animateTo('normal', idx, MG.RULETA_NORMAL.length);
+        setTimeout(() => { busy = false; refreshUI(); Swal.fire({ title: `¡+${v} crédito${v > 1 ? 's' : ''}!`, icon: 'success', ...swalCfg }); }, 5300);
+    };
+    window.spinPremium = async () => {
+        if (!cur || busy || cur.credits < MG.COSTO_PREMIUM) return; busy = true;
+        const idx = pick(MG.RULETA_PREMIUM), v = MG.RULETA_PREMIUM[idx].v, b = writeBatch(db), pr = doc(collection(db, 'prizes'));
+        b.update(doc(db, 'users', cur.uid), { credits: increment(-MG.COSTO_PREMIUM) });
+        b.set(pr, { uid: cur.uid, email: cur.email, v, fecha: Date.now(), estado: 'Pendiente de entrega' });
+        b.set(doc(collection(db, 'spins')), { uid: cur.uid, tipo: 'premium', texto: `${v} 💎`, fecha: Date.now() });
+        if (!(await commitSpin(b))) return;
+        animateTo('premium', idx, MG.RULETA_PREMIUM.length);
+        setTimeout(() => { busy = false; refreshUI(); Swal.fire({ title: `¡Ganaste ${v.toLocaleString('es-VE')} 💎!`, text: 'Reclámalos por WhatsApp.', icon: 'success', confirmButtonText: 'Reclamar ahora', ...swalCfg }).then(() => claimPrize(pr.id)); }, 5300);
+    };
+    window.addEventListener('DOMContentLoaded', () => { drawWheel('wheel-normal', MG.RULETA_NORMAL, i => String(i.v)); drawWheel('wheel-premium', MG.RULETA_PREMIUM, i => i.v + '💎'); renderOdds(); });
+    </script>
+
+
+    <!-- Sonidos (generados con Web Audio, no necesitan archivos) -->
+    <button id="sfx-toggle" onclick="sfxToggle()" title="Sonido" class="fixed bottom-4 left-4 z-[90] w-11 h-11 rounded-full bg-slate-900/90 border border-amber-500/40 text-lg hover:scale-110 transition">🔊</button>
+    <script>
+    (function () {
+        let ctx = null, on = true;
+        try { on = localStorage.getItem('mg_sound') !== 'off'; } catch (e) {}
+        const AC = window.AudioContext || window.webkitAudioContext;
+        function ac() { if (!AC) return null; if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume(); return ctx; }
+        function tone(f, d, type, vol, delay, slideTo) {
+            if (!on) return; const c = ac(); if (!c) return;
+            const t = c.currentTime + (delay || 0), o = c.createOscillator(), g = c.createGain();
+            o.type = type || 'sine'; o.frequency.setValueAtTime(f, t);
+            if (slideTo) o.frequency.exponentialRampToValueAtTime(slideTo, t + d);
+            g.gain.setValueAtTime(vol || 0.15, t); g.gain.exponentialRampToValueAtTime(0.0001, t + d);
+            o.connect(g); g.connect(c.destination); o.start(t); o.stop(t + d + 0.02);
+        }
+        const sfx = {
+            click: () => tone(700, 0.05, 'square', 0.05, 0, 400),
+            tick: () => tone(1300, 0.03, 'triangle', 0.09),
+            success: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.22, 'triangle', 0.14, i * 0.09)),
+            bigwin: () => { [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => tone(f, 0.28, 'square', 0.1, i * 0.1)); tone(1568, 0.7, 'triangle', 0.12, 0.7); },
+            error: () => { tone(300, 0.18, 'sawtooth', 0.1, 0, 150); tone(200, 0.25, 'sawtooth', 0.1, 0.16, 100); },
+            info: () => tone(880, 0.12, 'sine', 0.1)
+        };
+        window.sfx = sfx;
+        window.sfxToggle = function () {
+            on = !on; try { localStorage.setItem('mg_sound', on ? 'on' : 'off'); } catch (e) {}
+            document.getElementById('sfx-toggle').innerText = on ? '🔊' : '🔇'; if (on) sfx.click();
+        };
+        document.getElementById('sfx-toggle').innerText = on ? '🔊' : '🔇';
+        // clic en botones y enlaces
+        document.addEventListener('click', e => { if (e.target.closest('button:not(#sfx-toggle),a,[onclick]')) sfx.click(); }, true);
+        // sonido en alertas
+        if (window.Swal) {
+            const orig = Swal.fire.bind(Swal);
+            Swal.fire = function (...a) {
+                const o = typeof a[0] === 'object' ? a[0] : { icon: a[2], title: a[0] };
+                if (o.icon === 'success') (/Ganaste/.test(o.title || '') ? sfx.bigwin : sfx.success)();
+                else if (o.icon === 'error') sfx.error(); else if (o.icon) sfx.info();
+                return orig(...a);
+            };
+        }
+        // tic-tic de la ruleta: se activa cuando la rueda empieza a girar
+        function ticks() { let t = 0, iv = 35; while (t < 5000) { setTimeout(sfx.tick, t); t += iv; iv *= 1.09; } }
+        window.addEventListener('DOMContentLoaded', () => {
+            ['wheel-normal', 'wheel-premium'].forEach(id => {
+                const c = document.getElementById(id); if (!c) return;
+                new MutationObserver(ticks).observe(c, { attributes: true, attributeFilter: ['style'] });
+            });
+        });
+    })();
+    </script>
+
 </body>
 </html>
