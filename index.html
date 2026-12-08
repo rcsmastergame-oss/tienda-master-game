@@ -4,466 +4,418 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/jpeg" href="https://i.pinimg.com/736x/e9/99/70/e999708f0bd3b859ac081fe330be0e7d.jpg">
+    <meta name="description" content="MASTER GAME: recargas de Free Fire, Blood Strike, Roblox, COD Mobile, PlayStation, saldo Zinli y streaming (Netflix, Prime Video, Disney+). Precios en bolívares y entrega inmediata en Venezuela.">
+    <meta name="theme-color" content="#04060c">
+    <meta property="og:type" content="website"><meta property="og:locale" content="es_VE">
+    <meta property="og:title" content="MASTER GAME · Recargas Free Fire, juegos y streaming en Venezuela">
+    <meta property="og:description" content="Diamantes Free Fire, Roblox, COD Mobile, PSN, Zinli y streaming con precios en Bs. y entrega inmediata.">
+    <meta property="og:image" content="https://i.pinimg.com/736x/e9/99/70/e999708f0bd3b859ac081fe330be0e7d.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MASTER GAME","areaServed":"VE","description":"Recargas de videojuegos, saldo digital y streaming en Venezuela","contactPoint":{"@type":"ContactPoint","telephone":"+584145956693","contactType":"customer support","availableLanguage":"es"}}</script>
     <title>MASTER GAME - Portal Oficial de Recargas, Cuentas y Streaming N° 1 en Venezuela</title>
     
     <!-- Hojas de estilo y Scripts externos de alta gama -->
-    <link rel="stylesheet" href="optimización.css">
+    <link rel="stylesheet" href="optimización.css" onerror="this.remove()">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@600;800;900&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+    @theme{
+      --color-amber-300:#d6ff7a;--color-amber-400:#b8ff2e;--color-amber-500:#9cf000;--color-amber-600:#74c400;--color-amber-700:#528f00;--color-amber-950:#142a00;
+      --color-orange-400:#3df5b5;--color-orange-500:#19e6a1;--color-orange-600:#0fb87f;--color-orange-700:#0a8a5f;
+      --color-yellow-300:#e7ff9a;--color-yellow-500:#c6f21a;--color-yellow-400:#d7ff4a;
+    }
+    </style>
     <style>
-        body {
-            background-color: #020617;
-            color: #f8fafc;
-            font-family: 'Plus Jakarta Sans', 'Space Grotesk', sans-serif;
-            background-image: 
-                radial-gradient(circle at 10% 20%, rgba(245, 158, 11, 0.07) 0%, transparent 40%),
-                radial-gradient(circle at 90% 80%, rgba(59, 130, 246, 0.07) 0%, transparent 40%),
-                radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.04) 0%, transparent 50%),
-                linear-gradient(to bottom, rgba(2, 6, 23, 0.95), rgba(2, 6, 23, 1));
-            background-attachment: fixed;
-            overflow-x: hidden;
-        }
-        
-        .bg-grid {
-            background-size: 40px 40px;
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
-        }
+        body{background-color:#04060c;color:#f8fafc;font-family:'Plus Jakarta Sans','Space Grotesk',sans-serif;
+            background-image:radial-gradient(60% 40% at 12% 0%,rgba(184,255,46,.09),transparent),radial-gradient(50% 40% at 92% 30%,rgba(139,92,246,.10),transparent),radial-gradient(50% 40% at 50% 100%,rgba(25,230,161,.07),transparent);
+            background-attachment:fixed;overflow-x:hidden}
+        .font-display{font-family:'Unbounded','Plus Jakarta Sans',sans-serif}
+        .bg-grid{background-size:40px 40px;background-image:linear-gradient(to right,rgba(255,255,255,.015) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.015) 1px,transparent 1px)}
+        .glass-panel{background:rgba(11,15,30,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.07)}
+        .glass-card{background:rgba(15,23,42,.6);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.05);transition:all .4s cubic-bezier(.16,1,.3,1)}
+        .glass-card:hover{border-color:rgba(184,255,46,.4);transform:translateY(-4px);box-shadow:0 20px 40px -15px rgba(184,255,46,.15)}
+        .payment-info-box{display:none}.payment-info-box.active{display:block;animation:slideUp .35s cubic-bezier(.16,1,.3,1)}
+        @keyframes slideUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+        @keyframes pulseGlow{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.8;transform:scale(1.05)}}
+        .animate-pulse-slow{animation:pulseGlow 6s infinite ease-in-out}
+        @keyframes mq{to{transform:translateX(-50%)}}
+        .marquee-track{animation:mq 38s linear infinite}
+        @keyframes fl{0%,100%{transform:translateY(-50%) translateY(0)}50%{transform:translateY(-50%) translateY(-10px)}}
+        .float{animation:fl 5s ease-in-out infinite}
+        @keyframes sp{to{transform:rotate(360deg)}}
+        .spin{transform-origin:100px 100px;animation:sp 18s linear infinite}
+        .nav-a{padding:.5rem .8rem;border-radius:.75rem;cursor:pointer;transition:.2s}.nav-a:hover{background:rgba(184,255,46,.12);color:#b8ff2e}
+        .slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s}.slide.on{opacity:1;visibility:visible}
+        .hero-t span{color:var(--c);text-shadow:0 0 30px var(--c)}
+        .hero-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:20;width:2.5rem;height:2.5rem;border-radius:9999px;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.15);display:none;align-items:center;justify-content:center}
+        @media(min-width:768px){.hero-arrow{display:flex}}.hero-arrow:hover{background:#b8ff2e;color:#04060c}
+        .dot{width:.5rem;height:.5rem;border-radius:9999px;background:rgba(255,255,255,.3);transition:.3s}.dot.on{width:1.75rem;background:#b8ff2e}
+        .chip{display:inline-flex;align-items:center;gap:.4rem;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .7rem;border-radius:9999px;color:var(--c,#b8ff2e);background:color-mix(in srgb,var(--c,#b8ff2e) 14%,transparent);border:1px solid color-mix(in srgb,var(--c,#b8ff2e) 40%,transparent);backdrop-filter:blur(6px)}
+        .chip.live{color:#b8ff2e}.chip.live i{animation:pulseGlow 1.4s infinite}
+        .btn-main{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--c,#b8ff2e),color-mix(in srgb,var(--c,#b8ff2e) 60%,#19e6a1));color:#04060c;font-weight:900;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:.85rem 1.4rem;border-radius:1rem;box-shadow:0 8px 28px -8px var(--c,#b8ff2e);transition:.25s}
+        .btn-main:hover{transform:translateY(-2px) scale(1.02);filter:brightness(1.08)}
+        .btn-ghost{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.2);font-weight:900;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:.85rem 1.4rem;border-radius:1rem;transition:.25s}.btn-ghost:hover{background:rgba(255,255,255,.08)}
+        .cd{background:rgba(0,0,0,.55);border:1px solid rgba(184,255,46,.35);border-radius:.9rem;padding:.5rem .75rem;text-align:center;min-width:3.6rem}
+        .cd b{display:block;font-family:'Unbounded',sans-serif;font-size:1.3rem;color:#b8ff2e}.cd span{font-size:9px;font-weight:800;text-transform:uppercase;color:#94a3b8;letter-spacing:.1em}
+        .disc{width:100%;height:100%;border-radius:9999px;display:flex;align-items:center;justify-content:center;font-size:7rem;color:var(--c);background:radial-gradient(circle,color-mix(in srgb,var(--c) 25%,transparent),transparent 70%);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 40%,transparent),0 0 0 28px color-mix(in srgb,var(--c) 7%,transparent),0 0 0 56px color-mix(in srgb,var(--c) 4%,transparent);filter:drop-shadow(0 0 30px var(--c))}
+        .stat{background:rgba(15,23,42,.6);border:1px solid rgba(255,255,255,.07);border-radius:1.25rem;padding:.9rem;text-align:center}.stat b{display:block;font-family:'Unbounded',sans-serif;font-size:1.15rem;color:#b8ff2e}.stat span{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#94a3b8}
+        .sec-head{display:flex;align-items:center;gap:.9rem;margin-bottom:1.5rem;padding-bottom:.8rem;border-bottom:1px solid rgba(255,255,255,.06)}
+        .sec-head h2{font-family:'Unbounded',sans-serif;font-weight:900;text-transform:uppercase;font-size:1rem;line-height:1.2}.sec-head p{font-size:11px;color:#94a3b8;font-weight:700;margin-top:.15rem}
+        @media(min-width:768px){.sec-head h2{font-size:1.35rem}}
+        .sec-ic{--c:#b8ff2e;width:2.6rem;height:2.6rem;border-radius:.9rem;display:flex;align-items:center;justify-content:center;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);border:1px solid color-mix(in srgb,var(--c) 35%,transparent)}
+        .giant-word{position:absolute;right:-.5rem;bottom:-1.2rem;font-family:'Unbounded',sans-serif;font-weight:900;font-size:7rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.07);pointer-events:none;white-space:nowrap}
+        .giant-word.sm{font-size:3rem;bottom:-.3rem;right:.2rem}
+        .mini{background:rgba(0,0,0,.5);border:1px solid rgba(184,255,46,.25);border-radius:1rem;padding:.8rem .5rem;font-size:20px}.mini{line-height:1.5}
+        .ccard{position:relative;overflow:hidden;border-radius:1.4rem;padding:1.1rem;min-height:11rem;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,#070b14),#070b14 70%);border:1px solid color-mix(in srgb,var(--c) 30%,transparent);transition:.35s}
+        .ccard:hover{transform:translateY(-5px);box-shadow:0 20px 40px -20px var(--c)}
+        .gcard{position:relative;border-radius:1.5rem;overflow:hidden;background:#0a0f1c;border:1px solid rgba(255,255,255,.07);transition:.4s cubic-bezier(.16,1,.3,1);cursor:pointer;display:flex;flex-direction:column}
+        .gcard:hover{transform:translateY(-6px);border-color:var(--c);box-shadow:0 25px 50px -22px var(--c)}
+        .gcard .art{height:9rem;position:relative;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 40%,#04060c),#04060c)}
+        @media(min-width:768px){.gcard .art{height:11rem}}
+        .gcard .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;transition:.5s}.gcard:hover .art img{opacity:.85;transform:scale(1.07)}
+        .tagb{position:absolute;left:.7rem;bottom:.7rem;z-index:10;background:var(--c);color:#04060c;font-size:9px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .6rem;border-radius:.6rem}
+        .hotb{position:absolute;right:.7rem;top:.7rem;z-index:10;background:#ff3d81;color:#fff;font-size:9px;font-weight:900;letter-spacing:.08em;padding:.25rem .6rem;border-radius:.6rem;animation:pulseGlow 2s infinite}
+        .gbtn{display:flex;align-items:center;justify-content:center;gap:.4rem;width:100%;padding:.7rem;border-radius:.9rem;font-weight:900;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#04060c;background:var(--c);transition:.25s}.gcard:hover .gbtn{filter:brightness(1.12)}
+        .pack{display:flex;flex-direction:column;align-items:center;gap:.25rem;padding:1rem .6rem;border-radius:1.25rem;background:rgba(15,23,42,.6);border:1px solid rgba(255,255,255,.07);transition:.3s;text-align:center}
+        .pack:hover{border-color:#b8ff2e;transform:translateY(-4px);box-shadow:0 18px 36px -18px #b8ff2e}
+        .pack b{font-size:12px;font-weight:900}.pack small{font-size:10px;color:#94a3b8;font-weight:700}.pack em{font-style:normal;font-family:'Unbounded',sans-serif;font-weight:900;color:#b8ff2e;margin-top:.3rem}
+        .step{background:rgba(2,6,23,.5);border:1px solid rgba(255,255,255,.06);padding:1.5rem;border-radius:1.25rem}
+        .step i{font-style:normal;width:3rem;height:3rem;border-radius:1rem;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-weight:900;font-size:1.1rem;color:#b8ff2e;background:rgba(184,255,46,.1);border:1px solid rgba(184,255,46,.3)}
+        .step h4{font-weight:900;text-transform:uppercase;font-size:13px;margin-bottom:.4rem}.step p{font-size:12px;color:#94a3b8;font-weight:500}
+        .pay{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:9999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+        .faq{background:rgba(15,23,42,.6);border:1px solid rgba(255,255,255,.07);border-radius:1rem;padding:.9rem 1.1rem}.faq summary{cursor:pointer;font-weight:800;font-size:13px}.faq p{font-size:12px;color:#94a3b8;margin-top:.6rem}
+        .swal2-popup-gaming{background:rgba(11,15,30,.98)!important;border:1px solid rgba(184,255,46,.3)!important;border-radius:2rem!important;color:#f8fafc!important;box-shadow:0 0 50px rgba(0,0,0,.8),0 0 30px rgba(184,255,46,.2)!important}
+        .swal2-title-gaming{color:#fff!important;font-weight:900!important;text-transform:uppercase!important}
+        .swal2-confirm-gaming{background:linear-gradient(135deg,#b8ff2e,#19e6a1)!important;color:#020617!important;font-weight:900!important;text-transform:uppercase!important;border-radius:1rem!important;padding:.9rem 2.5rem!important;box-shadow:0 4px 20px rgba(184,255,46,.4)!important}
+        ::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#04060c}::-webkit-scrollbar-thumb{background:#1e293b;border-radius:4px}
 
-        .glass-panel {
-            background: rgba(11, 15, 30, 0.7);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.07);
-        }
+        .promo{position:relative;overflow:hidden;border-radius:1.6rem;padding:1.4rem;min-height:12rem;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;border:1px solid color-mix(in srgb,var(--c) 40%,transparent);background:radial-gradient(80% 90% at 90% 0%,color-mix(in srgb,var(--c) 35%,transparent),transparent 65%),linear-gradient(160deg,color-mix(in srgb,var(--c) 14%,#070b14),#04060c);transition:.4s}
+        .promo:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 25px 50px -22px var(--c)}
+        .promo>i.bg{position:absolute;right:-1rem;top:-.5rem;font-size:8rem;color:var(--c);opacity:.18;transform:rotate(-12deg)}
+        .promo h4{font-family:'Unbounded',sans-serif;font-weight:900;font-size:1.25rem;text-transform:uppercase;line-height:1.1;position:relative}.promo p{font-size:12px;color:#cbd5e1;margin:.4rem 0 .9rem;position:relative}
+        .wide{position:relative;overflow:hidden;border-radius:1.8rem;min-height:15rem;display:flex;align-items:flex-end;padding:1.5rem;cursor:pointer;border:1px solid color-mix(in srgb,var(--c) 40%,transparent);transition:.4s}
+        .wide:hover{transform:scale(1.015);box-shadow:0 30px 60px -28px var(--c)}
+        .wide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45;transition:.6s}.wide:hover img{opacity:.7;transform:scale(1.06)}
+        .wide:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,#04060c 5%,transparent 70%),linear-gradient(110deg,color-mix(in srgb,var(--c) 45%,transparent),transparent 60%)}
+        .wide>div{position:relative;z-index:2}.wide h4{font-family:'Unbounded',sans-serif;font-weight:900;font-size:1.5rem;text-transform:uppercase;line-height:1.05}
+        .hscroll{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.8rem;scrollbar-width:thin}
+        .hscroll>.pc{flex:0 0 9.5rem;scroll-snap-align:start;border-radius:1.2rem;padding:1rem;min-height:9rem;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,#070b14),#070b14 75%);border:1px solid color-mix(in srgb,var(--c) 28%,transparent);position:relative;overflow:hidden}
+        .pc b{font-family:'Unbounded',sans-serif;font-size:11px;text-transform:uppercase;display:block;margin-top:.7rem;line-height:1.2}.pc small{font-size:10px;color:#94a3b8;font-weight:800}
+        .trust{display:flex;gap:.8rem;align-items:center;padding:1rem;border-radius:1.2rem;background:rgba(15,23,42,.6);border:1px solid rgba(255,255,255,.07)}
+        .trust i{width:2.6rem;height:2.6rem;flex:none;border-radius:.9rem;display:flex;align-items:center;justify-content:center;color:#b8ff2e;background:rgba(184,255,46,.1)}.trust b{font-size:12px;font-weight:900;display:block}.trust span{font-size:10px;color:#94a3b8;font-weight:600}
+        .orb{position:absolute;border-radius:9999px;filter:blur(90px);pointer-events:none;animation:pulseGlow 7s infinite}
+        #bnav{position:fixed;left:.6rem;right:.6rem;bottom:.6rem;z-index:60;display:flex;justify-content:space-around;padding:.5rem;border-radius:1.4rem;background:rgba(7,11,20,.88);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.1)}
+        #bnav button{display:flex;flex-direction:column;align-items:center;gap:.15rem;font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:#94a3b8;padding:.35rem .6rem;border-radius:.9rem}#bnav button i{font-size:1.1rem}#bnav button:active,#bnav button:hover{color:#b8ff2e;background:rgba(184,255,46,.1)}
+        @media(min-width:768px){#bnav{display:none}}
 
-        .glass-card {
-            background: rgba(15, 23, 42, 0.6);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-        }
+        .pill{flex:none;display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:9999px;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;color:#cbd5e1;background:rgba(15,23,42,.7);border:1px solid rgba(255,255,255,.1);transition:.25s;--c:#b8ff2e}
+        .pill i{color:var(--c)}.pill.on{background:var(--c);color:#04060c;border-color:var(--c);box-shadow:0 8px 24px -8px var(--c)}.pill.on i{color:#04060c}
+        .pk{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem;text-align:left;padding:.9rem;border-radius:1.1rem;background:rgba(2,6,23,.55);border:1px solid rgba(255,255,255,.08);transition:.25s;position:relative;overflow:hidden}
+        .pk:hover,.pk:active{border-color:var(--c);transform:translateY(-3px);box-shadow:0 14px 30px -16px var(--c)}
+        .pk>i{color:var(--c);font-size:1rem;margin-bottom:.2rem}.pk b{font-size:12px;font-weight:800;line-height:1.25}.pk small{font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:#34d399}
+        .pk strong{font-family:'Unbounded',sans-serif;font-size:.95rem;font-weight:900;color:var(--c);margin-top:.5rem}.pk em{font-style:normal;font-size:10px;color:#94a3b8;font-weight:700}
 
-        .glass-card:hover {
-            border-color: rgba(245, 158, 11, 0.4);
-            transform: translateY(-4px);
-            box-shadow: 0 20px 40px -15px rgba(245, 158, 11, 0.15);
-        }
+        .pav{width:1.6rem;height:1.6rem;border-radius:9999px;object-fit:cover;border:2px solid var(--c);flex:none;background:#04060c}
+        .pill.on .pav{border-color:#04060c}
+        .av{width:3.6rem;height:3.6rem;border-radius:1.1rem;object-fit:cover;border:3px solid var(--c);background:#04060c;box-shadow:0 8px 22px -6px #000,0 0 18px -4px var(--c)}
+        .logo-chip{width:1.9rem;height:1.9rem;border-radius:.7rem;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.65);border:1px solid rgba(255,255,255,.12);font-size:.9rem;margin-bottom:.2rem}
+        .pkav{position:absolute;right:.6rem;top:.6rem;width:2rem;height:2rem;border-radius:.7rem;object-fit:cover;border:1.5px solid var(--c);opacity:.95}
 
-        .payment-info-box {
-            display: none;
-        }
-        .payment-info-box.active {
-            display: block;
-            animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-        }
+        .wa-ic{width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex:none}
+        .backbar{position:sticky;top:3.9rem;z-index:35;display:flex;gap:.5rem;margin:0 0 1rem;padding:.5rem 0}
+        .back-btn{display:inline-flex;align-items:center;gap:.6rem;padding:.7rem 1.1rem;border-radius:9999px;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:#04060c;background:linear-gradient(135deg,#b8ff2e,#19e6a1);box-shadow:0 8px 24px -8px #b8ff2e;transition:.25s}
+        .back-btn:hover{transform:translateX(-3px)}.back-btn.alt{color:#e2e8f0;background:rgba(7,11,20,.88);border:1px solid rgba(255,255,255,.18);box-shadow:none;backdrop-filter:blur(12px)}
 
-        @keyframes slideUp {
-            from { opacity: 0; transform: translateY(12px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @keyframes pulseGlow {
-            0%, 100% { opacity: 0.4; transform: scale(1); }
-            50% { opacity: 0.8; transform: scale(1.05); }
-        }
-
-        .animate-pulse-slow {
-            animation: pulseGlow 6s infinite ease-in-out;
-        }
-        
-        .swal2-popup-gaming {
-            background: rgba(11, 15, 30, 0.98) !important;
-            border: 1px solid rgba(245, 158, 11, 0.3) !important;
-            border-radius: 2rem !important;
-            backdrop-filter: blur(16px);
-            color: #f8fafc !important;
-            box-shadow: 0 0 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(245, 158, 11, 0.2) !important;
-        }
-        .swal2-title-gaming {
-            color: #ffffff !important;
-            font-weight: 900 !important;
-            text-transform: uppercase !important;
-            letter-spacing: -0.01em !important;
-        }
-        .swal2-confirm-gaming {
-            background: linear-gradient(135deg, #f59e0b, #ea580c) !important;
-            color: #020617 !important;
-            font-weight: 900 !important;
-            text-transform: uppercase !important;
-            letter-spacing: 0.05em !important;
-            border-radius: 1rem !important;
-            padding: 0.9rem 2.5rem !important;
-            box-shadow: 0 4px 20px rgba(245, 158, 11, 0.4) !important;
-            transition: all 0.3s ease !important;
-        }
-        .swal2-confirm-gaming:hover {
-            transform: scale(1.02);
-            box-shadow: 0 6px 25px rgba(245, 158, 11, 0.6) !important;
-        }
-
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #020617;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1e293b;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #334155;
-        }
+        html{scroll-behavior:auto}
+        :focus-visible{outline:2px solid #b8ff2e;outline-offset:2px;border-radius:.5rem}
+        #prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;background:linear-gradient(90deg,#b8ff2e,#19e6a1,#38bdf8);box-shadow:0 0 12px #b8ff2e}
+        #splash{position:fixed;inset:0;z-index:200;background:#04060c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;animation:splashOut .6s 2.2s forwards;transition:opacity .5s}
+        #splash.off{opacity:0;pointer-events:none}
+        #splash img{width:5rem;height:5rem;border-radius:1.4rem;box-shadow:0 0 60px rgba(184,255,46,.55);animation:pulseGlow 1.2s infinite}
+        #splash i{display:block;width:10rem;height:3px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden;position:relative}
+        #splash i:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#b8ff2e,#19e6a1);animation:ld 1.2s ease-in-out infinite}
+        @keyframes ld{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+        @keyframes splashOut{to{opacity:0;visibility:hidden;pointer-events:none}}
+        .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}.rv.in{opacity:1;transform:none}
+        .gcard,.ccard,.pk{background-image:radial-gradient(260px circle at var(--mx,50%) var(--my,-20%),color-mix(in srgb,var(--c,#b8ff2e) 16%,transparent),transparent 70%)}
+        #totop{position:fixed;right:1rem;bottom:11.5rem;z-index:55;width:2.8rem;height:2.8rem;border-radius:9999px;display:flex;align-items:center;justify-content:center;background:rgba(7,11,20,.9);border:1px solid rgba(184,255,46,.4);color:#b8ff2e;opacity:0;pointer-events:none;transition:.3s;backdrop-filter:blur(10px)}
+        #totop.on{opacity:1;pointer-events:auto}#totop:hover{background:#b8ff2e;color:#04060c}
+        @media(min-width:768px){#totop{bottom:6.5rem;right:1.6rem}}
+        #paybar{position:fixed;left:.6rem;right:.6rem;bottom:.6rem;z-index:61;display:none;align-items:center;justify-content:space-between;gap:.8rem;padding:.6rem .6rem .6rem 1.1rem;border-radius:1.4rem;background:rgba(7,11,20,.94);backdrop-filter:blur(18px);border:1px solid rgba(184,255,46,.35);box-shadow:0 -10px 40px -10px rgba(184,255,46,.25)}
+        #paybar small{display:block;font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#94a3b8}#paybar b{font-family:'Unbounded',sans-serif;font-size:1rem;color:#b8ff2e}
+        #paybar button{background:linear-gradient(135deg,#b8ff2e,#19e6a1);color:#04060c;font-weight:900;font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:.85rem 1.2rem;border-radius:1rem}
+        .in-form #paybar{display:flex}.in-form #bnav{display:none}.in-form .wa-float{bottom:6.5rem!important}.in-form #totop{bottom:11rem}.in-form #sfx-toggle{bottom:6.5rem!important}
+        @media(min-width:768px){#paybar{display:none!important}}
+        .brandstrip{overflow:hidden;border-radius:1.2rem;border:1px solid rgba(255,255,255,.07);background:rgba(11,15,30,.6);padding:.8rem 0;margin-top:.9rem;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+        .brandstrip .marquee-track{animation-duration:30s}.brandstrip span{display:inline-flex;align-items:center;gap:.6rem;font-family:'Unbounded',sans-serif;font-weight:800;font-size:11px;text-transform:uppercase;color:#cbd5e1}.brandstrip img{width:1.9rem;height:1.9rem;border-radius:.6rem}
+        .search{display:flex;align-items:center;gap:.7rem;padding:.8rem 1.1rem;border-radius:1rem;background:rgba(15,23,42,.7);border:1px solid rgba(255,255,255,.1);margin-bottom:.8rem}.search:focus-within{border-color:#b8ff2e;box-shadow:0 0 0 3px rgba(184,255,46,.12)}
+        .search input{flex:1;background:transparent;outline:none;font-size:13px;font-weight:700;min-width:0}.search i{color:#b8ff2e}
+        .kpi{padding:1.4rem 1rem;text-align:center;border-radius:1.4rem;background:linear-gradient(160deg,rgba(184,255,46,.08),rgba(7,11,20,.8));border:1px solid rgba(184,255,46,.2)}
+        .kpi b{display:block;font-family:'Unbounded',sans-serif;font-weight:900;font-size:1.8rem;color:#b8ff2e;text-shadow:0 0 24px rgba(184,255,46,.4)}.kpi span{font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:#94a3b8}
+        .fcol h5{font-family:'Unbounded',sans-serif;font-size:11px;font-weight:900;text-transform:uppercase;color:#e2e8f0;margin-bottom:.9rem}.fcol a,.fcol button{display:block;text-align:left;color:#94a3b8;font-weight:600;font-size:12px;padding:.25rem 0;cursor:pointer;transition:.2s}.fcol a:hover,.fcol button:hover{color:#b8ff2e;transform:translateX(3px)}
+        @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}}
     </style>
 </head>
-<body class="relative min-h-screen pb-20 bg-grid selection:bg-amber-500 selection:text-slate-950">
+<body class="relative min-h-screen pb-24 md:pb-20 bg-grid selection:bg-amber-500 selection:text-slate-950">
 
-    <!-- Top Announcement Bar / Aviso Global -->
-    <div class="bg-gradient-to-r from-amber-600 via-orange-600 to-amber-500 text-slate-950 text-[11px] font-black tracking-widest uppercase py-2 px-4 text-center relative z-50 shadow-md">
-        <div class="container mx-auto flex items-center justify-center gap-3">
-            <span class="flex h-2 w-2 relative">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-slate-950 opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2 w-2 bg-slate-950"></span>
-            </span>
-            <span>🚀 SOPORTE VIP ACTIVO 24/7 • ENTREGA INMEDIATA GARANTIZADA EN VENEZUELA</span>
-            <span class="hidden md:inline-block bg-slate-950/10 px-2.5 py-0.5 rounded-full text-[10px]">Tasa Actualizada</span>
+    <noscript><div style="background:#b8ff2e;color:#04060c;padding:1rem;text-align:center;font-weight:800">Activa JavaScript para ver el catálogo y recargar en MASTER GAME.</div></noscript>
+    <div id="splash" aria-hidden="true"><img src="https://i.pinimg.com/736x/e9/99/70/e999708f0bd3b859ac081fe330be0e7d.jpg" alt=""><div class="font-display font-black tracking-widest text-sm">MASTER <span style="color:#b8ff2e">GAME</span></div><i></i></div>
+    <div id="prog"></div>
+    <button id="totop" aria-label="Volver arriba" onclick="scrollTo({top:0,behavior:'smooth'})"><i class="fa-solid fa-arrow-up"></i></button>
+    <div id="paybar"><div><small>Total a pagar</small><b id="pb-total">—</b></div><button onclick="submitRecharge()"><i class="fa-solid fa-paper-plane"></i> Enviar pago</button></div>
+    <!-- ===== TICKER ===== -->
+    <div class="bg-[#b8ff2e] text-slate-950 text-[11px] font-black uppercase tracking-widest overflow-hidden relative z-50 py-2">
+        <div class="marquee-track flex gap-12 whitespace-nowrap w-max">
+            <span class="flex gap-12" id="tk1"></span><span class="flex gap-12" id="tk2"></span>
         </div>
     </div>
 
-    <!-- Botón Flotante de WhatsApp Corporativo -->
-    <a href="https://wa.me/584145956693?text=%C2%A1Hola%21+Necesito+asesor%C3%ada+VIP+con+una+recarga+o+servicio+en+MASTER+GAME." 
-       target="_blank" 
-       rel="noopener noreferrer"
-       class="fixed bottom-6 right-6 z-50 bg-gradient-to-tr from-emerald-500 to-green-400 text-slate-950 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-2xl md:text-3xl shadow-[0_0_30px_rgba(16,185,129,0.5)] hover:shadow-[0_0_45px_rgba(16,185,129,0.8)] transition-all duration-300 hover:scale-110 group cursor-pointer">
-        <i class="fa-brands fa-whatsapp"></i>
-        <span class="absolute right-20 bg-slate-950 border border-slate-800 text-slate-200 text-xs font-bold px-4 py-2.5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none shadow-2xl hidden md:block">
-            💬 ¿Necesitas ayuda? Escríbenos
-        </span>
+    <!-- WhatsApp flotante -->
+    <a href="https://wa.me/584145956693?text=%C2%A1Hola%21+Necesito+asesor%C3%ADa+VIP+con+una+recarga+o+servicio+en+MASTER+GAME." target="_blank" rel="noopener noreferrer"
+       class="wa-float fixed bottom-24 md:bottom-6 right-4 md:right-6 z-50 bg-gradient-to-tr from-emerald-500 to-green-400 text-slate-950 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-2xl md:text-3xl shadow-[0_0_30px_rgba(16,185,129,0.5)] hover:scale-110 transition group">
+        <svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-1.9c1.9 1 4 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.200 3 16 3zm0 23.300c-2.100 0-4.100-.6-5.800-1.700l-.4-.2-3.900 1.100 1.100-3.800-.3-.4A10.300 10.300 0 0 1 5.600 15.800C5.600 10.100 10.300 5.500 16 5.500s10.400 4.600 10.400 10.300S21.700 26.300 16 26.300zm5.700-7.700c-.3-.2-1.800-.9-2.100-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.300-.5-2.500-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2.100-.4 0-.5-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1.100 1.100-1.100 2.600s1.100 3 1.300 3.200c.2.200 2.200 3.400 5.300 4.700 3.100 1.300 3.100.9 3.600.8.600-.1 1.800-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg>
+        <span class="absolute right-20 bg-slate-950 border border-slate-800 text-slate-200 text-xs font-bold px-4 py-2.5 rounded-2xl opacity-0 group-hover:opacity-100 transition whitespace-nowrap pointer-events-none hidden md:block">💬 ¿Necesitas ayuda? Escríbenos</span>
     </a>
 
-    <!-- Encabezado Principal Estructurado -->
-    <header class="border-b border-slate-900 bg-slate-950/80 backdrop-blur-xl sticky top-0 z-40 px-4 py-3.5">
-        <div class="container mx-auto flex justify-between items-center max-w-6xl">
-            <a href="#" onclick="showSection('home-view'); return false;" class="flex items-center gap-3.5 group cursor-pointer">
+    <!-- ===== HEADER ===== -->
+    <header class="border-b border-white/5 bg-[#04060c]/80 backdrop-blur-xl sticky top-0 z-40 px-4 py-3">
+        <div class="container mx-auto flex justify-between items-center max-w-6xl gap-3">
+            <a href="#" onclick="showSection('home-view'); return false;" class="flex items-center gap-3 group">
                 <div class="relative">
-                    <div class="absolute -inset-0.5 bg-gradient-to-r from-amber-500 to-orange-500 rounded-2xl blur opacity-50 group-hover:opacity-100 transition duration-300"></div>
-                    <img src="https://i.pinimg.com/736x/e9/99/70/e999708f0bd3b859ac081fe330be0e7d.jpg" alt="Logo MASTER GAME" class="relative h-10 w-10 md:h-11 md:w-11 rounded-xl border border-slate-800 object-cover">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-amber-400 to-orange-500 rounded-2xl blur opacity-50 group-hover:opacity-100 transition"></div>
+                    <img src="https://i.pinimg.com/736x/e9/99/70/e999708f0bd3b859ac081fe330be0e7d.jpg" alt="Logo MASTER GAME" class="relative h-10 w-10 rounded-xl border border-slate-800 object-cover">
                 </div>
                 <div>
-                    <span class="font-black tracking-widest text-sm md:text-base uppercase block leading-none">
-                        MASTER <span class="bg-gradient-to-r from-amber-400 via-orange-400 to-yellow-300 bg-clip-text text-transparent">GAME</span>
-                    </span>
+                    <span class="font-display font-black tracking-wider text-sm uppercase block leading-none">MASTER <span class="text-amber-400">GAME</span></span>
                     <span class="text-[9px] font-extrabold text-slate-500 tracking-wider uppercase">Portal Oficial N° 1</span>
                 </div>
             </a>
-            
-            <div class="flex items-center gap-2 md:gap-3">
+            <nav class="hidden lg:flex items-center gap-1 text-[11px] font-black uppercase tracking-wider text-slate-300"><a class="nav-a" onclick="goTo('tienda')">Recargar</a><a class="nav-a" onclick="goTo('catalogo')">Catálogo</a><a class="nav-a" onclick="goTo('collabs')">Colabs</a><a class="nav-a" onclick="goTo('torneo')">Torneo</a><a class="nav-a" onclick="goTo('como')">Cómo comprar</a></nav>
+            <div class="flex items-center gap-2">
                 <button id="hdr-account" onclick="openAccount()" class="border border-amber-500/40 bg-amber-500/10 text-amber-400 text-[10px] md:text-[11px] px-3.5 py-1.5 rounded-full font-black uppercase tracking-wider hover:bg-amber-500/20 transition"><i class="fa-solid fa-user-plus"></i> Ingresar</button>
-                <div class="hidden sm:flex items-center gap-1.5 border border-slate-800 text-[10px] px-3.5 py-1.5 rounded-full font-extrabold bg-slate-900/50 text-slate-300 uppercase tracking-wider">
-                    <span class="text-amber-400">⭐</span> 5.0 <span class="text-slate-500 font-normal">|</span> 1.4k+ Órdenes
-                </div>
-                <div class="border border-emerald-500/30 text-[9px] md:text-[10px] px-3 py-1.5 rounded-full font-extrabold flex items-center gap-2 bg-emerald-950/30 text-emerald-400 uppercase tracking-wider shadow-[0_0_15px_rgba(16,185,129,0.1)]">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Servidor Blindado
-                </div>
+                <div class="hidden sm:flex items-center gap-1.5 border border-slate-800 text-[10px] px-3.5 py-1.5 rounded-full font-extrabold bg-slate-900/50 text-slate-300 uppercase tracking-wider"><span class="text-amber-400">⭐</span> 5.0 <span class="text-slate-600">|</span> 1.4k+ Órdenes</div>
             </div>
         </div>
     </header>
 
-    <!-- Tasa de Cambio Oculta (Mantiene la lógica original intacta) -->
     <input type="hidden" id="tasa_cambio" value="1100" onchange="recalculateAllPrices()">
 
-    <!-- Vista de Inicio / Catálogo General -->
-    <section id="home-view" class="container mx-auto px-4 py-8 md:py-12 max-w-6xl relative z-10">
-        
-        <!-- Elementos decorativos de fondo de alta gama -->
-        <div class="absolute top-10 left-1/4 w-[500px] h-[500px] bg-amber-500/10 rounded-full blur-[180px] pointer-events-none animate-pulse-slow"></div>
-        <div class="absolute top-96 right-1/4 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-[180px] pointer-events-none animate-pulse-slow"></div>
+    <!-- ===== HOME ===== -->
+    <section id="home-view" class="relative z-10">
+      <div class="orb w-96 h-96 bg-lime-300/10 -top-10 left-0"></div><div class="orb w-96 h-96 bg-violet-500/10 top-[1400px] right-0"></div>
+      <div class="container mx-auto px-4 py-5 md:py-8 max-w-6xl relative">
 
-        <!-- Hero Section -->
-        <div class="text-center mb-12 md:mb-16 relative">
-            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-[11px] font-black tracking-widest text-amber-400 uppercase mb-5 shadow-xl backdrop-blur-md">
-                <i class="fa-solid fa-shield-halved text-amber-500"></i> PLATAFORMA AUTORIZADA DE RECARGAS Y STREAMING
-            </div>
-            <h1 class="text-3xl sm:text-5xl md:text-7xl font-black mb-6 tracking-tight uppercase leading-[1.1]">
-                RECARGAS Y CUENTAS <br><span class="bg-gradient-to-r from-amber-400 via-orange-500 to-yellow-300 bg-clip-text text-transparent drop-shadow-[0_2px_15px_rgba(245,158,11,0.25)]">100% AUTOMÁTICAS Y VIP</span>
-            </h1>
-            <p class="text-slate-300 text-xs sm:text-sm md:text-base max-w-2xl mx-auto font-medium leading-relaxed px-2">
-                Procesa tus pagos de forma blindada, recibe atención prioritaria en Venezuela y obtén tus diamantes, saldo o servicios de entretenimiento de forma inmediata.
-            </p>
+        <!-- 1. HERO -->
+        <div id="hero" class="relative rounded-[2rem] overflow-hidden border border-white/10 h-[430px] sm:h-[400px] md:h-[390px] shadow-[0_30px_80px_-30px_rgba(184,255,46,.25)]">
+            <div id="slides"></div>
+            <button onclick="heroGo(-1)" class="hero-arrow left-3" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+            <button onclick="heroGo(1)" class="hero-arrow right-3" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+            <canvas id="fx" class="absolute inset-0 w-full h-full pointer-events-none z-[5]"></canvas>
+            <div id="dots" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-20"></div>
         </div>
 
-        <!-- Feed en Vivo Dinámico -->
-        <div class="max-w-xl mx-auto mb-14 glass-panel rounded-2xl p-3.5 md:p-4 shadow-2xl relative overflow-hidden">
-            <div class="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-amber-500 via-orange-500 to-amber-600"></div>
-            <div class="flex items-center gap-3.5 md:gap-4">
-                <div class="relative flex items-center justify-center flex-shrink-0">
-                    <span class="absolute w-3 h-3 bg-emerald-500 rounded-full animate-ping opacity-75"></span>
-                    <span class="relative w-2 h-2 bg-emerald-500 rounded-full"></span>
+        <div class="brandstrip" aria-label="Productos disponibles"><div class="marquee-track flex gap-10 w-max"><span class="flex gap-10" id="br1"></span><span class="flex gap-10" id="br2"></span></div></div>
+
+        <!-- 2. RECARGA RÁPIDA (precios en Bs.) -->
+        <div id="tienda" class="pt-8">
+            <div class="sec-head">
+                <span class="sec-ic"><i class="fa-solid fa-bolt"></i></span>
+                <div class="flex-1"><h2>¿Qué quieres recargar?</h2><p>Elige tu producto y paquete · Precios en bolívares</p></div>
+                <span class="chip" id="rate-chip">Tasa: —</span>
+            </div>
+            <div id="pills" class="hscroll !snap-none mb-4"></div>
+            <div class="glass-panel rounded-[1.75rem] p-4 md:p-6">
+                <div class="flex items-center justify-between gap-3 mb-4">
+                    <div class="flex items-center gap-3"><div id="q-ic" class="w-11 h-11 rounded-2xl flex items-center justify-center text-xl"></div><div><div id="q-name" class="font-display font-black text-base md:text-lg uppercase leading-tight"></div><div id="q-sub" class="text-[11px] text-slate-400 font-bold"></div></div></div>
+                    <button id="q-all" class="btn-main !py-2.5 !px-4 hidden sm:inline-flex">Ver todo <i class="fa-solid fa-chevron-right text-[9px]"></i></button>
                 </div>
-                <div class="flex-1 min-w-0">
-                    <div class="text-[9px] font-black uppercase text-slate-400 tracking-widest mb-0.5">Sincronización del Servidor en Vivo</div>
-                    <div id="live-feed-text" class="text-xs font-bold text-slate-200 transition-all duration-500 transform translate-y-0 opacity-100 truncate">
-                        Buscando últimas transacciones de pago en los servidores...
-                    </div>
-                </div>
+                <div id="q-grid" class="grid grid-cols-2 md:grid-cols-4 gap-2.5 md:gap-3"></div>
+                <p class="text-[10px] text-slate-500 mt-3 font-semibold">Toca un paquete para continuar con tu pedido. El total final se confirma al elegir el método de pago (Zinli suma 10% de comisión).</p>
             </div>
         </div>
 
-        <!-- BANNER TORNEO FREE FIRE -->
-        <div class="max-w-4xl mx-auto mb-14 rounded-3xl overflow-hidden relative border border-amber-500/30 bg-gradient-to-r from-slate-950 via-amber-950/40 to-slate-950 shadow-[0_0_40px_rgba(245,158,11,0.15)]">
-            <div class="absolute -right-10 -top-10 w-56 h-56 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
-            <div class="relative p-6 md:p-8 flex flex-col md:flex-row items-center gap-5 md:gap-8 text-center md:text-left">
-                <div class="text-5xl md:text-6xl">🏆</div>
-                <div class="flex-1">
-                    <div class="text-[10px] font-black tracking-widest uppercase text-amber-400 mb-1">Torneo Free Fire MASTER GAME</div>
-                    <h3 class="text-xl md:text-3xl font-black uppercase leading-tight">Recarga este mes y <span class="text-amber-400">participas</span></h3>
-                    <p class="text-slate-300 text-xs md:text-sm mt-2 font-medium">El ganador se lleva <b class="text-white">1.000 💎 diamantes de Free Fire</b>. El torneo es <b class="text-white">una vez al mes</b>: si tienes al menos 1 recarga <b class="text-white">confirmada</b> durante el mes, tienes tu entrada. Al comenzar un nuevo mes la entrada se reinicia y debes recargar de nuevo. Además, cada recarga te da <b class="text-white">1 giro gratis</b> en la Ruleta de Créditos.</p>
-                </div>
-                <div class="flex flex-col gap-2 w-full md:w-auto">
-                    <div class="bg-slate-950/70 border border-slate-800 rounded-2xl px-5 py-3">
-                        <div id="banner-month" class="text-[9px] font-black uppercase tracking-widest text-slate-500">Tu entrada</div>
-                        <div id="banner-entries" class="text-2xl font-black text-amber-400">—</div>
-                    </div>
-                    <button onclick="openAccount()" class="bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-black uppercase text-[11px] tracking-wider px-5 py-3 rounded-xl hover:scale-[1.02] transition">Mi cuenta y ruletas</button>
-                </div>
-            </div>
+        <!-- 3. CATÁLOGO -->
+        <div id="catalogo" class="pt-14">
+            <div class="sec-head"><span class="sec-ic" style="--c:#38bdf8"><i class="fa-solid fa-store"></i></span><div class="flex-1"><h2>Catálogo completo</h2><p>Todo en un solo lugar</p></div></div>
+            <label class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="cat-search" type="search" placeholder="Buscar juego o servicio… (Free Fire, Netflix, Roblox)" autocomplete="off" aria-label="Buscar producto"></label>
+            <div id="cat-tabs" class="flex gap-2 mb-4 overflow-x-auto pb-1"></div>
+            <div id="cat-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4"></div>
         </div>
 
-        <!-- CATEGORÍA 1: VIDEOJUEGOS Y SALDOS -->
-        <div class="mb-16">
-            <div class="flex items-center justify-between mb-8 pb-3 border-b border-slate-900">
-                <div class="flex items-center gap-3">
-                    <div class="p-2.5 bg-amber-500/10 border border-amber-500/20 rounded-xl text-amber-400 text-base shadow-inner"><i class="fa-solid fa-gamepad"></i></div>
-                    <h2 class="text-base md:text-lg font-black uppercase tracking-wider text-slate-100">Videojuegos y Billeteras Digitales</h2>
+        <div class="pt-14 grid grid-cols-2 md:grid-cols-4 gap-3"><div class="kpi"><b data-count="1400" data-suf="+">0</b><span>Órdenes entregadas</span></div><div class="kpi"><b data-count="5" data-dec="1">0</b><span>Valoración ⭐</span></div><div class="kpi"><b data-count="24" data-suf="/7">0</b><span>Soporte VIP</span></div><div class="kpi"><b data-count="9">0</b><span>Productos y servicios</span></div></div>
+
+        <!-- 4. FREE FIRE × BEN 10 y COLABS -->
+        <div id="collabs" class="pt-14">
+            <div class="sec-head"><span class="sec-ic"><i class="fa-solid fa-fire-flame-curved"></i></span><div><h2>Colaboraciones de Free Fire</h2><p>Lo más nuevo · Diciembre 2026</p></div></div>
+            <div class="relative rounded-[2rem] overflow-hidden border border-lime-300/30 mb-3 p-6 md:p-9" style="background:radial-gradient(70% 120% at 100% 0%,rgba(184,255,46,.28),transparent 60%),linear-gradient(120deg,#0b2410,#04060c 70%)">
+                <div class="giant-word">BEN 10</div>
+                <div class="relative grid md:grid-cols-[1fr_auto] gap-6 items-center">
+                    <div>
+                        <span class="chip live"><i class="fa-solid fa-circle text-[6px]"></i> ACTIVA AHORA · 30 NOV – 29 DIC</span>
+                        <h3 class="font-display font-black text-3xl md:text-5xl mt-3 leading-[1.05] uppercase">Es hora de <span class="text-amber-400">ser héroe</span></h3>
+                        <p class="text-slate-300 text-sm mt-3 max-w-xl">Conjunto Ben Tennyson, transformaciones de Fuego y Alien X, la casa rodante del Abuelo Max y la máscara de Vilgax. Primera colab global de Free Fire con una serie animada occidental.</p>
+                        <div class="flex flex-wrap gap-2 mt-4"><button onclick="pickQuick('free_fire');goTo('tienda')" class="btn-main">Comprar diamantes <i class="fa-solid fa-chevron-right text-[9px]"></i></button></div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2 md:w-72 text-center text-[11px] font-black uppercase tracking-wider"><div class="mini">🧑‍🚀<br>Conjunto Ben</div><div class="mini">🔥<br>Fuego</div><div class="mini">🌀<br>Alien X</div><div class="mini">🚐<br>Casa Abuelo Max</div></div>
                 </div>
-                <span class="text-xs font-extrabold text-slate-500 uppercase tracking-wider hidden sm:block">Entrega Directa ID</span>
             </div>
-            
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
-                <!-- Free Fire -->
-                <div onclick="openStore('free_fire')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQph6F7GPWBlpy3aM8ymdQKDOVZUVGdWcyOdq1rIG2Zxg&s=10" alt="Free Fire Cover" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-slate-900/90 border border-slate-800 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(245,158,11,0.5)] transition-all">
-                                <i class="fa-solid fa-fire-flame-curved text-2xl md:text-4xl text-amber-500"></i>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-amber-500 text-slate-950 text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">ID Directo</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-amber-400 transition-colors">FREE FIRE</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Diamantes directo a tu ID de forma legal y verificada.</p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Recargar <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
-                    </div>
-                </div>
+            <div id="collab-grid" class="grid grid-cols-2 lg:grid-cols-5 gap-3"></div>
+            <div class="pt-6"><div class="text-[11px] font-black uppercase tracking-widest text-slate-400 mb-3">🎞️ Colaboraciones anteriores</div><div id="past-collabs" class="hscroll"></div></div>
+            <p class="text-[10px] text-slate-500 mt-2 leading-relaxed">Banners ilustrativos creados por MASTER GAME. Free Fire es marca de Garena; Ben 10 y demás marcas pertenecen a sus respectivos dueños. Sin afiliación oficial. Fechas y recompensas pueden variar según la región.</p>
+        </div>
 
-                <!-- Blood Strike -->
-                <div onclick="openStore('blood_strike')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1AbMCOiiQAvD7jqudP8L6Mpdw4hRHobQzwyRvuMFltQgGrk188R6KUPsy&s=10" alt="Blood Strike Cover" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-slate-900/90 border border-slate-800 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(249,115,22,0.5)] transition-all">
-                                <i class="fa-solid fa-crosshairs text-2xl md:text-4xl text-orange-500"></i>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-orange-500 text-slate-950 text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">Oro Directo</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-orange-400 transition-colors">BLOOD STRIKE</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Oro de combate y pases de batalla a tu ID.</p>
+        <!-- 5. TORNEO + RULETA (ids originales) -->
+        <div id="torneo" class="pt-14">
+            <div class="rounded-[2rem] overflow-hidden relative border border-amber-500/30 p-6 md:p-9" style="background:radial-gradient(60% 100% at 0% 0%,rgba(139,92,246,.25),transparent 60%),radial-gradient(60% 100% at 100% 100%,rgba(184,255,46,.2),transparent 60%),#070b14">
+                <div class="giant-word">1000💎</div>
+                <div class="relative flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
+                    <div class="text-6xl">🏆</div>
+                    <div class="flex-1">
+                        <div class="text-[10px] font-black tracking-widest uppercase text-amber-400 mb-1">Torneo Free Fire MASTER GAME</div>
+                        <h3 class="font-display text-2xl md:text-4xl font-black uppercase leading-tight">Recarga este mes y <span class="text-amber-400">participas</span></h3>
+                        <p class="text-slate-300 text-xs md:text-sm mt-2 font-medium">El ganador se lleva <b class="text-white">1.000 💎 diamantes de Free Fire</b>. Con al menos 1 recarga <b class="text-white">confirmada</b> en el mes tienes tu entrada y se reinicia cada mes. Cada recarga te da <b class="text-white">1 giro gratis</b> en la Ruleta de Créditos; con 100 créditos giras la Ruleta Premium.</p>
                     </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-orange-500 to-red-600 text-slate-950 font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Recargar <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
-                    </div>
-                </div>
-
-                <!-- Roblox -->
-                <div onclick="openStore('roblox')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://i.pinimg.com/1200x/64/12/21/64122160e5ac45779fa3dacfcc980c49.jpg" alt="Roblox Cover" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-slate-900/90 border border-slate-800 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(239,68,68,0.5)] transition-all">
-                                <i class="fa-solid fa-cube text-2xl md:text-4xl text-red-500"></i>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-red-600 text-white text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">Vía WhatsApp</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-red-400 transition-colors">ROBLOX</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Recarga de Robux segura con asistencia por WhatsApp.</p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-red-600 to-rose-600 text-white font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Comprar <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
-                    </div>
-                </div>
-
-                <!-- Call of Duty Mobile -->
-                <div onclick="openStore('cod_mobile')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://i.pinimg.com/736x/60/66/e4/6066e42229dfe9263f1ec7e6beaa2e5c.jpg" alt="COD Mobile Cover" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-slate-900/90 border border-slate-800 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(16,185,129,0.5)] transition-all">
-                                <i class="fa-solid fa-gun text-2xl md:text-4xl text-emerald-500"></i>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-emerald-500 text-slate-950 text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">CP Directos</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-emerald-400 transition-colors">COD MOBILE</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Puntos CP para pases y ruletas de forma garantizada.</p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-slate-950 font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Comprar CP <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
-                    </div>
-                </div>
-
-                <!-- PlayStation -->
-                <div onclick="openStore('playstation')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://i.pinimg.com/736x/ca/be/7a/cabe7a7e2371300bc8efa3f19e4808a2.jpg" alt="PlayStation Cover" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-slate-900/90 border border-slate-800 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(59,130,246,0.5)] transition-all">
-                                <i class="fa-brands fa-playstation text-2xl md:text-4xl text-blue-500"></i>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-blue-600 text-slate-100 text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">Pines Digitales</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-blue-400 transition-colors">PLAYSTATION</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Gift Cards oficiales para tu cuenta de PSN Store USA.</p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Ver Pines <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
-                    </div>
-                </div>
-
-                <!-- Zinli -->
-                <div onclick="openStore('zinli_sale')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://i.pinimg.com/736x/83/a4/b4/83a4b41e4757f02a720839d515b11878.jpg" alt="Zinli Cover" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-slate-900/90 border border-slate-800 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(168,85,247,0.5)] transition-all">
-                                <i class="fa-solid fa-credit-card text-2xl md:text-4xl text-purple-400"></i>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-purple-600 text-white text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">Monto Libre</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-purple-400 transition-colors">SALDO ZINLI</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Compra saldo en dólares para tu tarjeta Zinli pagando en Bs.</p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Comprar Saldo <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
+                    <div class="flex flex-col gap-2 w-full md:w-auto">
+                        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl px-5 py-3"><div id="banner-month" class="text-[9px] font-black uppercase tracking-widest text-slate-500">Tu entrada</div><div id="banner-entries" class="text-2xl font-black text-amber-400">—</div></div>
+                        <button onclick="openAccount()" class="btn-main justify-center">Mi cuenta y ruletas</button>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- CATEGORÍA 2: STREAMING Y ENTRETENIMIENTO -->
-        <div class="mb-16">
-            <div class="flex items-center justify-between mb-8 pb-3 border-b border-slate-900">
-                <div class="flex items-center gap-3">
-                    <div class="p-2.5 bg-rose-500/10 border border-rose-500/20 rounded-xl text-rose-400 text-base shadow-inner"><i class="fa-solid fa-tv"></i></div>
-                    <h2 class="text-base md:text-lg font-black uppercase tracking-wider text-slate-100">Streaming y Entretenimiento</h2>
+        <!-- 6. CÓMO COMPRAR -->
+        <div id="como" class="pt-14">
+            <div class="glass-panel rounded-[2rem] p-6 md:p-10">
+                <h3 class="text-center font-display text-lg md:text-2xl font-black uppercase mb-8">¿Cómo comprar en Master Game?</h3>
+                <div class="grid md:grid-cols-3 gap-4 text-center">
+                    <div class="step"><i>1</i><h4>Elige tu producto</h4><p>Selecciona el juego, paquete o servicio que deseas.</p></div>
+                    <div class="step"><i>2</i><h4>Realiza el pago</h4><p>Pago Móvil, Binance Pay o Zinli con los datos oficiales.</p></div>
+                    <div class="step"><i>3</i><h4>Recibe al instante</h4><p>Envía tu comprobante y recibe tu recarga en minutos.</p></div>
                 </div>
-                <span class="text-xs font-extrabold text-slate-500 uppercase tracking-wider hidden sm:block">Pantallas y Cuentas VIP</span>
+                <div class="flex flex-wrap justify-center gap-3 mt-8 text-[11px] font-black uppercase tracking-wider"><span class="pay"><i class="fa-solid fa-mobile-screen"></i> Pago Móvil</span><span class="pay"><i class="fa-solid fa-coins"></i> Binance Pay</span><span class="pay"><i class="fa-solid fa-credit-card"></i> Zinli</span></div>
             </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-                <!-- Netflix -->
-                <div onclick="openStore('netflix')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?q=80&w=600&auto=format&fit=crop" alt="Netflix Background" class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:opacity-70 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-red-600/20 border border-red-500/40 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(220,38,38,0.7)] transition-all">
-                                <span class="text-2xl md:text-3xl font-black text-red-600 tracking-tighter">N</span>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-red-600 text-white text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">Pantalla / Cuenta Completa</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-red-500 transition-colors">NETFLIX VIP</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Disfruta de tus series y películas favoritas en Ultra HD sin caídas.</p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-red-600 to-rose-700 text-white font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Ver Planes Netflix <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
-                    </div>
-                </div>
-
-                <!-- Prime Video -->
-                <div onclick="openStore('prime_video')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://i.pinimg.com/736x/c2/55/72/c255723048beffa67d18be0a53a4b679.jpg" alt="Prime Video Background" class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:opacity-70 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-cyan-500/20 border border-cyan-400/40 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(6,182,212,0.7)] transition-all">
-                                <i class="fa-solid fa-play text-xl md:text-2xl text-cyan-400"></i>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-cyan-600 text-slate-950 text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">Acceso Inmediato</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-cyan-400 transition-colors">PRIME VIDEO</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Cuentas estables y garantizadas de Amazon Prime Video.</p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-cyan-600 to-blue-600 text-slate-950 font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Ver Planes Prime <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
-                    </div>
-                </div>
-
-                <!-- Disney Plus -->
-                <div onclick="openStore('disney_plus')" class="group cursor-pointer glass-card rounded-2xl md:rounded-3xl overflow-hidden p-4 md:p-6 flex flex-col justify-between relative">
-                    <div>
-                        <div class="h-32 md:h-44 bg-slate-950 rounded-xl md:rounded-2xl mb-4 overflow-hidden flex items-center justify-center relative border border-slate-900 shadow-inner">
-                            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=600&auto=format&fit=crop" alt="Disney Plus Background" class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:opacity-70 transition-all duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20"></div>
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-indigo-600/20 border border-indigo-500/40 flex items-center justify-center group-hover:shadow-[0_0_25px_rgba(99,102,241,0.7)] transition-all">
-                                <i class="fa-solid fa-wand-magic-sparkles text-xl md:text-2xl text-indigo-400"></i>
-                            </div>
-                            <span class="absolute bottom-2.5 left-2.5 bg-indigo-600 text-white text-[9px] md:text-[10px] font-black tracking-widest uppercase px-2.5 py-0.5 rounded-lg z-10 shadow">Garantía Total</span>
-                        </div>
-                        <h3 class="text-sm md:text-xl font-black tracking-wider group-hover:text-indigo-400 transition-colors">DISNEY+</h3>
-                        <p class="text-slate-400 text-[11px] md:text-xs mt-1.5 font-medium line-clamp-2">Todo el contenido de Disney, Pixar, Marvel y Star en alta definición.</p>
-                    </div>
-                    <div class="mt-5 pt-3.5 border-t border-slate-900/80">
-                        <button class="w-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-black py-2.5 md:py-3 rounded-xl flex items-center justify-center gap-1.5 text-[10px] md:text-xs uppercase tracking-wider shadow-md group-hover:brightness-110 transition-all">Ver Planes Disney <i class="fa-solid fa-chevron-right text-[8px]"></i></button>
-                    </div>
-                </div>
+            <div class="mt-3 grid grid-cols-2 md:grid-cols-4 gap-3">
+                <div class="trust"><i class="fa-solid fa-bolt"></i><div><b>Entrega inmediata</b><span>En minutos</span></div></div>
+                <div class="trust"><i class="fa-solid fa-headset"></i><div><b>Soporte 24/7</b><span>Por WhatsApp</span></div></div>
+                <div class="trust"><i class="fa-solid fa-shield-halved"></i><div><b>Pago seguro</b><span>Datos oficiales</span></div></div>
+                <div class="trust"><i class="fa-solid fa-id-badge"></i><div><b>ID verificado</b><span>Antes de pagar</span></div></div>
+            </div>
+            <div class="mt-3 space-y-2">
+                <details class="faq"><summary>¿Cuánto tarda mi recarga?</summary><p>Los juegos por ID se procesan de forma automática en minutos tras confirmar tu pago.</p></details>
+                <details class="faq"><summary>¿Qué necesito para recargar Free Fire?</summary><p>Tu ID de jugador y tu WhatsApp. Verificamos el ID antes de pagar.</p></details>
+                <details class="faq"><summary>¿Dónde encuentro mi ID de Free Fire?</summary><p>Entra al lobby y toca tu foto de perfil: tu ID aparece debajo de tu nombre. Cópialo y pégalo en el pedido; verificamos el nickname antes de que pagues.</p></details>
+                <details class="faq"><summary>¿Puedo pagar en dólares?</summary><p>Sí. Si eliges Binance Pay o Zinli, todo el pedido se muestra en USD (Zinli suma 10% de comisión). Con Pago Móvil pagas en bolívares.</p></details>
+                <details class="faq"><summary>¿Me equivoqué de ID o de monto, qué hago?</summary><p>Escríbenos de inmediato por WhatsApp con tu comprobante y te ayudamos. Revisa siempre tu ID antes de enviar el pago.</p></details>
+                <details class="faq"><summary>¿Cómo funcionan las ruletas?</summary><p>Cada recarga confirmada te da 1 giro gratis en la Ruleta de Créditos. Con 100 créditos puedes girar la Ruleta Premium por diamantes. Las probabilidades reales se muestran en tu cuenta.</p></details>
+                <details class="faq"><summary>¿Los precios son en bolívares?</summary><p>Sí, se calculan con la tasa del día que ves arriba. El total final se confirma al elegir el método de pago.</p></details>
+            </div>
+            <div class="mt-6 rounded-[2rem] p-8 md:p-10 text-center border border-white/10" style="background:radial-gradient(60% 120% at 50% 0%,rgba(184,255,46,.22),transparent 65%),#070b14">
+                <h3 class="font-display text-2xl md:text-4xl font-black uppercase leading-tight">¿Listo para <span class="text-amber-400">recargar</span>?</h3>
+                <div class="flex flex-wrap justify-center gap-3 mt-5"><button onclick="goTo('tienda')" class="btn-main">Elegir mi recarga</button><a target="_blank" rel="noopener noreferrer" href="https://wa.me/584145956693" class="btn-ghost"><svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-1.9c1.9 1 4 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.200 3 16 3zm0 23.300c-2.100 0-4.100-.6-5.800-1.700l-.4-.2-3.900 1.100 1.100-3.800-.3-.4A10.300 10.300 0 0 1 5.600 15.800C5.600 10.100 10.300 5.500 16 5.500s10.400 4.600 10.400 10.300S21.700 26.300 16 26.300zm5.700-7.700c-.3-.2-1.800-.9-2.100-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.300-.5-2.500-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2.100-.4 0-.5-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1.100 1.100-1.100 2.600s1.100 3 1.300 3.200c.2.200 2.200 3.400 5.300 4.700 3.100 1.300 3.100.9 3.600.8.600-.1 1.800-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg> Hablar con un asesor</a></div>
             </div>
         </div>
-
-        <!-- Sección Informativa de Confianza y Pasos -->
-        <div class="glass-panel rounded-3xl p-6 md:p-10 mb-12 relative overflow-hidden">
-            <div class="absolute top-0 right-0 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
-            <h3 class="text-center text-lg md:text-2xl font-black uppercase tracking-wider mb-8 text-white">¿Cómo Comprar en Master Game?</h3>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
-                <div class="bg-slate-950/40 border border-slate-900 p-6 rounded-2xl">
-                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 font-black text-lg flex items-center justify-center mx-auto mb-4 border border-amber-500/20">1</div>
-                    <h4 class="font-extrabold text-sm uppercase text-white mb-2">Elige tu Producto</h4>
-                    <p class="text-xs text-slate-400 font-medium">Selecciona el videojuego, paquete o servicio de streaming que deseas adquirir.</p>
-                </div>
-                <div class="bg-slate-950/40 border border-slate-900 p-6 rounded-2xl">
-                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 font-black text-lg flex items-center justify-center mx-auto mb-4 border border-amber-500/20">2</div>
-                    <h4 class="font-extrabold text-sm uppercase text-white mb-2">Realiza el Pago</h4>
-                    <p class="text-xs text-slate-400 font-medium">Transfiere por Pago Móvil, Binance Pay o Zinli usando los datos oficiales de la plataforma.</p>
-                </div>
-                <div class="bg-slate-950/40 border border-slate-900 p-6 rounded-2xl">
-                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-400 font-black text-lg flex items-center justify-center mx-auto mb-4 border border-amber-500/20">3</div>
-                    <h4 class="font-extrabold text-sm uppercase text-white mb-2">Recibe al Instante</h4>
-                    <p class="text-xs text-slate-400 font-medium">Envía tu comprobante y automatiza la recarga en tu cuenta en cuestión de minutos.</p>
-                </div>
-            </div>
-        </div>
-
+      </div>
     </section>
+
+    <!-- Feed en vivo (flotante, conserva id) -->
+    <div class="hidden"><div id="live-feed-text"></div></div>
+
+    <script>
+    (function(){
+      const $=id=>document.getElementById(id);
+      const tasa=()=>parseFloat($('tasa_cambio').value)||1;
+      const bs=u=>(u*tasa()).toLocaleString('es-VE',{minimumFractionDigits:2,maximumFractionDigits:2});
+      window.goTo=id=>{if($('home-view').classList.contains('hidden'))showSection('home-view');setTimeout(()=>{const e=$(id);if(e)window.scrollTo({top:e.getBoundingClientRect().top+scrollY-76,behavior:'smooth'})},120)};
+
+      /* ticker */
+      const tk=['🔥 Free Fire × Ben 10 hasta el 29 Dic','💱 Precios en Bs. con tasa del día','🏆 Torneo mensual: 1.000 💎','⚡ Entrega inmediata en Venezuela','🎡 1 giro gratis por recarga','📺 Netflix · Prime · Disney+'].map(t=>`<span>${t}</span>`).join('');
+      $('tk1').innerHTML=tk;$('tk2').innerHTML=tk;
+
+      /* hero */
+      const omni=`<svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-[0_0_40px_rgba(184,255,46,.6)]"><defs><radialGradient id="og"><stop offset="0" stop-color="#b8ff2e" stop-opacity=".5"/><stop offset="1" stop-color="#b8ff2e" stop-opacity="0"/></radialGradient></defs><circle cx="100" cy="100" r="98" fill="url(#og)"/><circle cx="100" cy="100" r="70" fill="#07110a" stroke="#b8ff2e" stroke-width="6"/><circle class="spin" cx="100" cy="100" r="58" fill="none" stroke="#b8ff2e" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 6"/><path d="M68 62H132L108 100L132 138H68L92 100Z" fill="#b8ff2e"/></svg>`;
+      const disc=(i,c)=>`<div class="disc" style="--c:${c}"><i class="fa-solid ${i}"></i></div>`;
+      const cd=`<div class="flex gap-2 mt-3">${[['d','Días'],['h','Hrs'],['m','Min'],['s','Seg']].map(([k,l])=>`<div class="cd"><b data-cd="${k}">00</b><span>${l}</span></div>`).join('')}</div>`;
+      const S=[
+       {c:'#b8ff2e',bg:'linear-gradient(115deg,#0d3a14,#04060c 65%)',k:'🔥 COLAB ACTIVA · HASTA 29 DIC',t:'FREE FIRE <span>× BEN 10</span>',s:'Es hora de ser héroe. Recarga tus diamantes en Bs. antes de que termine.',cta:'Recargar Free Fire',act:"pickQuick('free_fire');goTo('tienda')",extra:cd,art:omni},
+       {c:'#38bdf8',bg:'linear-gradient(115deg,#082a46,#04060c 65%)',k:'🏆 FFWS 2026 · BANGKOK',t:'GRAN FINAL <span>GLOBAL</span>',s:'La élite de Free Fire ya vivió su final 2026. Sube tu ranked con diamantes y pases.',cta:'Ver paquetes',act:"pickQuick('free_fire');goTo('tienda')",art:disc('fa-trophy','#38bdf8')},
+       {c:'#e879f9',bg:'linear-gradient(115deg,#37094d,#04060c 65%)',k:'🎡 EXCLUSIVO MASTER GAME',t:'GIRA Y GANA <span>💎</span>',s:'1 giro gratis por recarga y torneo mensual de 1.000 diamantes.',cta:'Mi cuenta y ruletas',act:'openAccount()',art:disc('fa-dharmachakra','#e879f9')},
+       {c:'#fb7185',bg:'linear-gradient(115deg,#4a0a14,#04060c 65%)',k:'📺 STREAMING VIP',t:'NETFLIX · PRIME <span>· DISNEY+</span>',s:'Pantallas y cuentas completas con soporte por WhatsApp.',cta:'Ver planes',act:"pickQuick('netflix');goTo('tienda')",art:disc('fa-tv','#fb7185')}];
+      $('slides').innerHTML=S.map(x=>`<div class="slide" style="background:${x.bg};--c:${x.c}"><div class="absolute inset-0 opacity-[.07]" style="background-image:radial-gradient(#fff 1px,transparent 1px);background-size:22px 22px"></div><div class="absolute -right-6 top-1/2 -translate-y-1/2 w-56 h-56 md:w-[22rem] md:h-[22rem] opacity-30 md:opacity-100 float">${x.art}</div><div class="relative h-full flex flex-col justify-center px-6 md:px-12 pb-8 max-w-2xl"><span class="chip self-start" style="--c:${x.c}">${x.k}</span><h2 class="font-display font-black text-[1.9rem] sm:text-5xl md:text-6xl leading-[1.02] mt-3 uppercase hero-t">${x.t}</h2><p class="text-slate-200 text-sm md:text-base mt-3 max-w-lg">${x.s}</p>${x.extra||''}<div class="mt-4"><button onclick="${x.act}" class="btn-main" style="--c:${x.c}">${x.cta} <i class="fa-solid fa-chevron-right text-[9px]"></i></button></div></div></div>`).join('');
+      $('dots').innerHTML=S.map((_,i)=>`<button onclick="heroTo(${i})" class="dot" aria-label="Slide ${i+1}"></button>`).join('');
+      let cur=0,timer;
+      window.heroTo=n=>{cur=(n+S.length)%S.length;document.querySelectorAll('.slide').forEach((e,i)=>e.classList.toggle('on',i===cur));document.querySelectorAll('.dot').forEach((e,i)=>e.classList.toggle('on',i===cur));clearInterval(timer);timer=setInterval(()=>heroTo(cur+1),6500)};
+      window.heroGo=d=>heroTo(cur+d);heroTo(0);
+      const END=new Date(2026,11,29,23,59,59);
+      const tick=()=>{const d=Math.max(0,END-new Date()),v={d:Math.floor(d/864e5),h:Math.floor(d/36e5)%24,m:Math.floor(d/6e4)%60,s:Math.floor(d/1e3)%60};document.querySelectorAll('[data-cd]').forEach(e=>e.textContent=String(v[e.dataset.cd]).padStart(2,'0'))};
+      tick();setInterval(tick,1000);
+
+      /* productos */
+      const PR=[
+       ['free_fire','Free Fire','Diamantes directo a tu ID','juegos','#b8ff2e','fa-solid fa-fire-flame-curved','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQph6F7GPWBlpy3aM8ymdQKDOVZUVGdWcyOdq1rIG2Zxg&s=10','🔥 COLAB BEN 10'],
+       ['blood_strike','Blood Strike','Oro y pases de batalla','juegos','#ff7a1a','fa-solid fa-crosshairs','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1AbMCOiiQAvD7jqudP8L6Mpdw4hRHobQzwyRvuMFltQgGrk188R6KUPsy&s=10'],
+       ['roblox','Roblox','Robux con asistencia por WhatsApp','juegos','#ef4444','fa-solid fa-cube','https://i.pinimg.com/1200x/64/12/21/64122160e5ac45779fa3dacfcc980c49.jpg'],
+       ['cod_mobile','COD Mobile','Puntos CP garantizados','juegos','#10b981','fa-solid fa-gun','https://i.pinimg.com/736x/60/66/e4/6066e42229dfe9263f1ec7e6beaa2e5c.jpg'],
+       ['playstation','PlayStation','Gift Cards PSN Store USA','cards','#3b82f6','fa-brands fa-playstation','https://i.pinimg.com/736x/ca/be/7a/cabe7a7e2371300bc8efa3f19e4808a2.jpg'],
+       ['zinli_sale','Saldo Zinli','Saldo en dólares pagando en Bs.','cards','#a855f7','fa-solid fa-credit-card','https://i.pinimg.com/736x/83/a4/b4/83a4b41e4757f02a720839d515b11878.jpg'],
+       ['netflix','Netflix VIP','Series y películas en Ultra HD','stream','#e50914','fa-solid fa-n','https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?q=80&w=600&auto=format&fit=crop'],
+       ['prime_video','Prime Video','Cuentas estables de Amazon Prime','stream','#06b6d4','fa-solid fa-play','https://i.pinimg.com/736x/c2/55/72/c255723048beffa67d18be0a53a4b679.jpg'],
+       ['disney_plus','Disney+','Disney, Pixar, Marvel y Star','stream','#6366f1','fa-solid fa-wand-magic-sparkles','https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=600&auto=format&fit=crop']];
+      /* ===== Logos y portadas generados en SVG (sin imágenes externas) ===== */
+      const GL={
+       free_fire:(g,b)=>`<path d="M52 12c3 15 22 24 22 46a24 24 0 0 1-48 0c0-12 6-19 11-26 1 9 5 12 9 13-3-13-1-23 6-33z" fill="${g}"/><path d="M50 50c2 7 11 10 11 19a11 11 0 0 1-22 0c0-6 4-9 6-13 1 4 3 5 5 5-1-4-1-8 0-11z" fill="${b}"/>`,
+       blood_strike:g=>`<circle cx="50" cy="50" r="27" fill="none" stroke="${g}" stroke-width="6"/><path d="M50 12v20M50 68v20M12 50h20M68 50h20" stroke="${g}" stroke-width="6" stroke-linecap="round"/><path d="M50 40c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z" fill="${g}"/>`,
+       roblox:(g,b)=>`<rect x="27" y="27" width="46" height="46" rx="6" transform="rotate(14 50 50)" fill="${g}"/><rect x="42" y="42" width="16" height="16" rx="2" transform="rotate(14 50 50)" fill="${b}"/>`,
+       cod_mobile:g=>`<path d="M24 22l26 16 26-16M24 42l26 16 26-16M24 62l26 16 26-16" fill="none" stroke="${g}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`,
+       playstation:g=>`<g fill="none" stroke="${g}" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><path d="M30 17l12 20H18z"/><circle cx="72" cy="28" r="10"/><path d="M62 62l20 20M82 62L62 82"/><rect x="19" y="62" width="20" height="20" rx="2"/></g>`,
+       zinli_sale:(g,b)=>`<rect x="16" y="28" width="68" height="44" rx="8" fill="${g}"/><rect x="16" y="39" width="68" height="9" fill="${b}"/><circle cx="68" cy="62" r="6" fill="${b}"/>`,
+       netflix:g=>`<rect x="30" y="18" width="13" height="64" fill="${g}"/><rect x="57" y="18" width="13" height="64" fill="${g}"/><path d="M30 18h13l27 64H57z" fill="${g}"/>`,
+       prime_video:g=>`<path d="M38 22l30 22-30 22z" fill="${g}"/><path d="M24 74q26 14 52 0" fill="none" stroke="${g}" stroke-width="6" stroke-linecap="round"/>`,
+       disney_plus:g=>`<path d="M44 12c3 18 8 24 26 28-18 4-23 10-26 28-3-18-8-24-26-28 18-4 23-10 26-28z" fill="${g}"/><path d="M76 64v20M66 74h20" stroke="${g}" stroke-width="6" stroke-linecap="round"/>`};
+      const uri=s=>'data:image/svg+xml;utf8,'+encodeURIComponent(s);
+      const gcol=k=>k==='free_fire'?'#07110a':'#fff';
+      const mkLogo=(k,c)=>uri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient></defs><rect width="100" height="100" fill="${c}"/><rect width="100" height="100" fill="url(#s)"/>${GL[k](gcol(k),c)}</svg>`);
+      const mkCover=(k,c,n)=>uri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".1"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></linearGradient><pattern id="p" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="5" height="14" fill="#fff" fill-opacity=".06"/></pattern></defs><rect width="400" height="200" fill="${c}"/><rect width="400" height="200" fill="url(#p)"/><rect width="400" height="200" fill="url(#s)"/><circle cx="330" cy="60" r="120" fill="#fff" fill-opacity=".07"/><g transform="translate(205 -18) scale(2.3)" opacity=".32">${GL[k](gcol(k),c)}</g><text x="18" y="180" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="30" fill="#fff" fill-opacity=".95" letter-spacing="2">${n.toUpperCase()}</text></svg>`);
+      PR.forEach(p=>{p[9]=mkCover(p[0],p[4],p[1]);p[6]=mkLogo(p[0],p[4])});
+      window.imgFb=(e,ic)=>{const i=document.createElement('i');i.className=ic;i.style.color=getComputedStyle(e).borderColor;e.replaceWith(i)};
+      const av=(p,c)=>`<img class="${c}" src="${p[6]}" alt="${p[1]}" loading="lazy" onerror="imgFb(this,'${p[5]}')">`;
+      const minUsd=k=>k==='zinli_sale'?null:Math.min(...listaPaquetes[k].map(p=>p.priceUSD));
+      $('pills').innerHTML=PR.map(p=>`<button class="pill" data-k="${p[0]}" style="--c:${p[4]}" onclick="pickQuick('${p[0]}')">${av(p,'pav')}${p[1]}</button>`).join('');
+      window.quick=(j,id)=>{openStore(j);const r=document.querySelector(`input[name="paquete"][value="${id}"]`);if(r)r.closest('label').click()};
+      window.pickQuick=k=>{
+        const p=PR.find(x=>x[0]===k);if(!p)return;
+        document.querySelectorAll('.pill').forEach(e=>e.classList.toggle('on',e.dataset.k===k));
+        $('q-ic').style.cssText=`background:color-mix(in srgb,${p[4]} 15%,transparent);color:${p[4]}`;$('q-ic').innerHTML=av(p,'w-full h-full rounded-2xl object-cover');
+        $('q-name').textContent=p[1];$('q-sub').textContent=p[2];$('q-all').onclick=()=>openStore(k);
+        if(k==='zinli_sale'){$('q-grid').innerHTML=`<div class="col-span-full text-center py-6"><p class="text-sm text-slate-300 font-semibold mb-1">Tú eliges el monto en USD</p><p class="text-xs text-slate-400 mb-4">1 USD = ${bs(1)} Bs. (+10% comisión Zinli)</p><button class="btn-main" style="--c:${p[4]}" onclick="openStore('zinli_sale')">Elegir monto <i class="fa-solid fa-chevron-right text-[9px]"></i></button></div>`;return}
+        $('q-grid').innerHTML=listaPaquetes[k].map(g=>`<button class="pk" style="--c:${p[4]}" onclick="quick('${k}','${g.id}')"><img class="pkav" src="${p[6]}" alt="" loading="lazy" onerror="this.remove()"><i class="fa-solid ${g.icon}"></i><b>${g.name}</b><small>${g.bonus}</small><strong class="card-price-render" data-usd="${g.priceUSD}">${bs(g.priceUSD)} Bs.</strong><em>$${g.priceUSD.toFixed(2)} USD</em></button>`).join('');
+      };
+      /* catálogo */
+      const CT=[['all','Todo'],['juegos','🎮 Juegos'],['cards','💳 Gift Cards y Saldo'],['stream','📺 Streaming']];
+      $('cat-tabs').innerHTML=CT.map(c=>`<button class="pill" data-c="${c[0]}" onclick="catF('${c[0]}')">${c[1]}</button>`).join('');
+      window.catF=c=>{document.querySelectorAll('#cat-tabs .pill').forEach(e=>e.classList.toggle('on',e.dataset.c===c));window.catC=c;$('cat-grid').innerHTML=PR.filter(p=>(c==='all'||p[3]===c)&&(!window.catQ||p[1].toLowerCase().includes(window.catQ))).map(p=>{const m=minUsd(p[0]);return `<div class="gcard group" style="--c:${p[4]}" onclick="openStore('${p[0]}')"><div class="art !h-28 md:!h-36"><img src="${p[9]}" alt="${p[1]}" loading="lazy"><div class="absolute inset-0 bg-gradient-to-t from-[#0a0f1c] via-transparent"></div>${p[7]?`<span class="hotb">${p[7]}</span>`:''}</div><div class="px-3.5 -mt-7 relative z-10 flex items-end justify-between">${av(p,'av')}<span class="logo-chip"><i class="${p[5]}" style="color:${p[4]}"></i></span></div><div class="px-3.5 pb-3.5 pt-2 flex-1 flex flex-col"><h3 class="font-display font-black text-xs md:text-sm uppercase">${p[1]}</h3><p class="text-slate-400 text-[11px] mt-1 flex-1">${p[2]}</p><div class="mt-3 text-[11px] text-slate-400 font-bold">${m===null?'<span style="color:'+p[4]+'" class="font-black">Monto libre</span>':'Desde <b class="card-price-render text-white text-sm" data-usd="'+m+'">'+bs(m)+' Bs.</b>'}</div><button class="gbtn mt-3">Ver paquetes <i class="fa-solid fa-chevron-right text-[8px]"></i></button></div></div>`}).join('')};
+      /* colabs */
+      const C=[['Jujutsu Kaisen','2026 · Global','#8b5cf6','fa-eye','2026'],['Gintama','Abr – May 2026','#38bdf8','fa-bolt','FINALIZADA'],['Choppy Cuts','2026 · Global','#f472b6','fa-scissors','2026'],['Snickers','2026 · Regional','#f59e0b','fa-candy-cane','REGIONAL'],['10° Aniversario','Llega en 2027','#facc15','fa-cake-candles','PRÓXIMAMENTE']];
+      $('collab-grid').innerHTML=C.map(c=>`<div class="ccard" style="--c:${c[2]}"><div class="giant-word sm">${c[0].split(' ')[0]}</div><span class="chip">${c[4]}</span><i class="fa-solid ${c[3]} text-3xl mt-4" style="color:${c[2]}"></i><h4 class="font-display font-black text-sm md:text-base uppercase mt-3 leading-tight">${c[0]}</h4><p class="text-[11px] text-slate-400 font-bold mt-1">${c[1]}</p></div>`).join('');
+      const P=[['Naruto Shippuden','2025','#fb923c','fa-leaf'],['El Juego del Calamar','2025','#ec4899','fa-circle-play'],['Digimon','2025','#38bdf8','fa-dragon'],['Soul Land','2025','#a78bfa','fa-hammer'],['Heartrocker','2025/26','#f43f5e','fa-guitar'],['Nailoong','2025','#facc15','fa-face-smile'],['Blue Lock','2024','#3b82f6','fa-futbol'],['Lamborghini','2023','#eab308','fa-car'],['Devil May Cry 5','2023','#ef4444','fa-skull'],['BTS','2022','#c084fc','fa-music'],['Attack on Titan','2021','#84cc16','fa-shield'],['One Punch Man','2021','#fde047','fa-hand-fist']];
+      $('past-collabs').innerHTML=P.map(p=>`<div class="pc" style="--c:${p[2]}"><i class="fa-solid ${p[3]} text-2xl" style="color:${p[2]}"></i><b>${p[0]}</b><small>${p[1]}</small></div>`).join('');
+      window.addEventListener('DOMContentLoaded',()=>{const _ss=window.showSection;window.showSection=id=>{_ss(id);document.body.classList.toggle('in-form',id==='form-view');document.documentElement.scrollTop=0;document.body.scrollTop=0;window.scrollTo(0,0)};const _os=window.openStore;window.openStore=function(j){_os(j);recalculateAllPrices();window.scrollTo(0,0);const q=PR.find(x=>x[0]===j),i=document.getElementById('banner-img-src');if(q&&i){i.src=q[9];i.classList.remove('opacity-35');i.classList.add('opacity-80')}};catF('all');pickQuick('free_fire');const bh=PR.map(p=>`<span><img src="${p[6]}" alt="">${p[1]}</span>`).join('');$('br1').innerHTML=bh;$('br2').innerHTML=bh;$('cat-search').addEventListener('input',e=>{window.catQ=e.target.value.trim().toLowerCase();catF(window.catC||'all');if(!$('cat-grid').children.length)$('cat-grid').innerHTML='<div class="col-span-full text-center text-sm text-slate-400 font-bold py-10">No encontramos ese producto. Escríbenos por WhatsApp y lo conseguimos 😉</div>'});$('rate-chip').textContent='💱 1 USD = '+bs(1)+' Bs.'});
+    })();
+    </script>
+    <nav id="bnav">
+        <button onclick="showSection('home-view')"><i class="fa-solid fa-house"></i>Inicio</button>
+        <button onclick="goTo('tienda')"><i class="fa-solid fa-bolt"></i>Recargar</button>
+        <button onclick="goTo('catalogo')"><i class="fa-solid fa-store"></i>Catálogo</button>
+        <button onclick="goTo('collabs')"><i class="fa-solid fa-fire-flame-curved"></i>Colabs</button>
+        <button onclick="openAccount()"><i class="fa-solid fa-user"></i>Cuenta</button>
+    </nav>
 
     <!-- Vista de Formulario / Tienda Interactiva -->
     <section id="form-view" class="container mx-auto px-4 py-8 max-w-4xl hidden relative z-10">
         
-        <button onclick="showSection('home-view')" class="mb-6 flex items-center gap-2 text-xs font-black uppercase tracking-widest text-slate-400 hover:text-white transition-colors duration-250 cursor-pointer bg-slate-900/60 border border-slate-800 px-4 py-2.5 rounded-xl">
-            <i class="fa-solid fa-arrow-left-long"></i> Volver al Catálogo Principal
-        </button>
+        <div class="backbar"><button onclick="showSection('home-view')" class="back-btn"><i class="fa-solid fa-arrow-left-long"></i> Volver al inicio</button><button onclick="goTo('tienda')" class="back-btn alt"><i class="fa-solid fa-grip"></i> Otros productos</button></div>
 
         <div id="game-image-banner" class="w-full h-36 md:h-48 rounded-2xl md:rounded-3xl overflow-hidden mb-6 md:mb-8 relative border border-slate-900 hidden shadow-2xl">
             <img id="banner-img-src" src="" alt="Game Banner" class="w-full h-full object-cover opacity-35">
@@ -494,11 +446,12 @@
                                 <input type="text" id="player_id" placeholder="Ingresa tus datos" onchange="verificarIdEnTiempoReal()" class="w-full bg-slate-950 border border-slate-800 focus:border-amber-500/60 focus:ring-1 focus:ring-amber-500/30 rounded-xl py-3.5 pl-14 pr-4 text-sm font-bold placeholder-slate-600 outline-none transition-all">
                             </div>
                             <div id="live-api-status" class="mt-2 text-xs font-bold hidden transition-all duration-300"></div>
+                            <details class="faq !p-3 mt-3"><summary class="!text-[11px]">¿Dónde encuentro mi ID?</summary><p>En Free Fire toca tu foto de perfil en el lobby: el ID está bajo tu nombre. En otros juegos búscalo en tu perfil o ajustes de cuenta.</p></details>
                         </div>
                         <div>
                             <label class="block text-[10px] font-black uppercase text-slate-400 tracking-wider mb-2">Tu número de WhatsApp</label>
                             <div class="relative">
-                                <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-emerald-500 text-xs font-bold"><i class="fa-brands fa-whatsapp"></i></span>
+                                <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-emerald-500 text-xs font-bold"><svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-1.9c1.9 1 4 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.200 3 16 3zm0 23.300c-2.100 0-4.100-.6-5.800-1.700l-.4-.2-3.900 1.100 1.100-3.800-.3-.4A10.300 10.300 0 0 1 5.600 15.800C5.600 10.100 10.300 5.500 16 5.500s10.400 4.600 10.400 10.300S21.700 26.300 16 26.300zm5.700-7.700c-.3-.2-1.800-.9-2.100-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.300-.5-2.500-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2.100-.4 0-.5-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1.100 1.100-1.100 2.600s1.100 3 1.300 3.200c.2.200 2.200 3.400 5.300 4.700 3.100 1.300 3.100.9 3.600.8.600-.1 1.800-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg></span>
                                 <input type="tel" id="player_whatsapp" placeholder="Ej: 04241234567" class="w-full bg-slate-950 border border-slate-800 focus:border-amber-500/60 focus:ring-1 focus:ring-amber-500/30 rounded-xl py-3.5 pl-10 pr-4 text-sm font-bold placeholder-slate-600 outline-none transition-all">
                             </div>
                         </div>
@@ -518,7 +471,7 @@
                             <div>
                                 <label class="block text-[10px] font-black uppercase text-slate-400 tracking-wider mb-2">Tu número de WhatsApp</label>
                                 <div class="relative">
-                                    <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-emerald-500 text-xs font-bold"><i class="fa-brands fa-whatsapp"></i></span>
+                                    <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-emerald-500 text-xs font-bold"><svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-1.9c1.9 1 4 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.200 3 16 3zm0 23.300c-2.100 0-4.100-.6-5.800-1.700l-.4-.2-3.900 1.100 1.100-3.800-.3-.4A10.300 10.300 0 0 1 5.600 15.800C5.600 10.100 10.300 5.500 16 5.500s10.400 4.600 10.400 10.300S21.700 26.300 16 26.300zm5.700-7.700c-.3-.2-1.800-.9-2.100-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.300-.5-2.500-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2.100-.4 0-.5-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1.100 1.100-1.100 2.600s1.100 3 1.300 3.200c.2.200 2.200 3.400 5.300 4.700 3.100 1.300 3.100.9 3.600.8.600-.1 1.800-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg></span>
                                     <input type="tel" id="player_whatsapp_cred" placeholder="Ej: 04241234567" class="w-full bg-slate-950 border border-slate-800 focus:border-amber-500/60 focus:ring-1 focus:ring-amber-500/30 rounded-xl py-3.5 pl-10 pr-4 text-sm font-bold placeholder-slate-600 outline-none transition-all">
                                 </div>
                             </div>
@@ -595,6 +548,7 @@
                             </div>
                             <div class="flex-1 text-xs space-y-2 text-center sm:text-left w-full">
                                 <div class="text-[10px] font-black tracking-widest text-amber-500 uppercase mb-1">Datos de Binance Pay</div>
+                                <p class="text-sm"><span class="text-slate-500 font-bold">Monto a enviar:</span> <b id="pay-usd-binance" class="font-black text-amber-400">$0.00 USD</b></p>
                                 <p><span class="text-slate-500 font-bold">Correo de Cuenta:</span> <span class="font-black text-slate-200">snaidernarvaez18@gmail.com</span></p>
                                 <button type="button" onclick="copyText('snaidernarvaez18@gmail.com', this)" class="mt-2 text-[9px] font-black uppercase tracking-wider bg-slate-900 border border-slate-800 text-slate-300 px-3 py-1.5 rounded-lg hover:bg-slate-800 transition-colors cursor-pointer"><i class="fa-regular fa-copy mr-1"></i> Copiar Correo</button>
                             </div>
@@ -609,6 +563,7 @@
                             </div>
                             <div class="flex-1 text-xs space-y-2 text-center sm:text-left w-full">
                                 <div class="text-[10px] font-black tracking-widest text-purple-400 uppercase mb-1">Datos de Cuenta Zinli Receptor</div>
+                                <p class="text-sm"><span class="text-slate-500 font-bold">Monto a enviar:</span> <b id="pay-usd-zinli" class="font-black text-purple-300">$0.00 USD</b></p>
                                 <p><span class="text-slate-500 font-bold">Correo Receptor:</span> <span class="font-black text-slate-200">rcsmastergame@gmail.com</span></p>
                                 <button type="button" onclick="copyText('rcsmastergame@gmail.com', this)" class="mt-2 text-[9px] font-black uppercase tracking-wider bg-slate-900 border border-slate-800 text-slate-300 px-3 py-1.5 rounded-lg hover:bg-slate-800 transition-colors cursor-pointer"><i class="fa-regular fa-copy mr-1"></i> Copiar Correo Receptor</button>
                             </div>
@@ -660,14 +615,15 @@
                         <span id="summary-delivery-channel" class="text-emerald-400 uppercase">⚡ Automático</span>
                     </div>
                     <div class="border-t border-slate-900 my-2 pt-4 flex justify-between items-baseline">
-                        <span class="text-sm font-black uppercase text-slate-300">Total a Pagar (Bs.)</span>
+                        <span id="summary-total-label" class="text-sm font-black uppercase text-slate-300">Total a Pagar (Bs.)</span>
                         <span id="summary-total-price" class="text-lg md:text-xl font-black text-amber-400 tracking-tight">0.00 Bs.</span>
                     </div>
                 </div>
 
-                <button type="submit" id="submit-btn" onclick="submitRecharge(); return false;" class="w-full bg-gradient-to-r from-amber-500 via-orange-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-slate-950 font-black py-3.5 md:py-4 rounded-2xl text-xs uppercase tracking-widest transition-all shadow-[0_4px_25px_rgba(245,158,11,0.3)] flex items-center justify-center gap-2 cursor-pointer transform hover:-translate-y-0.5">
+                <button type="submit" id="submit-btn" onclick="submitRecharge(); return false;" class="w-full bg-gradient-to-r from-amber-500 via-orange-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-slate-950 font-black py-3.5 md:py-4 rounded-2xl text-xs uppercase tracking-widest transition-all shadow-[0_4px_25px_rgba(184,255,46,0.3)] flex items-center justify-center gap-2 cursor-pointer transform hover:-translate-y-0.5">
                     <i class="fa-solid fa-paper-plane"></i> Enviar Reporte de Pago
                 </button>
+                <div class="grid grid-cols-3 gap-2 mt-4 text-center text-[9px] font-black uppercase tracking-wider text-slate-400"><div class="trust !flex-col !p-2.5 !gap-1"><i class="fa-solid fa-bolt !w-8 !h-8"></i>Entrega inmediata</div><div class="trust !flex-col !p-2.5 !gap-1"><i class="fa-solid fa-shield-halved !w-8 !h-8"></i>Pago seguro</div><div class="trust !flex-col !p-2.5 !gap-1"><i class="fa-solid fa-headset !w-8 !h-8"></i>Soporte 24/7</div></div>
             </div>
         </form>
     </section>
@@ -675,7 +631,7 @@
     <!-- Pie de página Institucional -->
     <!-- ===== VISTA MI CUENTA ===== -->
     <section id="account-view" class="container mx-auto px-4 py-8 max-w-5xl hidden relative z-10">
-        <button onclick="showSection('home-view')" class="text-xs font-black uppercase tracking-wider text-slate-400 hover:text-amber-400 mb-6"><i class="fa-solid fa-arrow-left mr-2"></i>Volver al inicio</button>
+        <div class="backbar"><button onclick="showSection('home-view')" class="back-btn"><i class="fa-solid fa-arrow-left-long"></i> Volver al inicio</button></div>
 
         <div class="glass-panel rounded-3xl p-5 md:p-7 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
@@ -742,7 +698,7 @@
     </section>
 
     <section id="admin-view" class="container mx-auto px-4 py-8 max-w-5xl hidden relative z-10">
-        <button onclick="openAccount()" class="text-xs font-black uppercase tracking-wider text-slate-400 hover:text-amber-400 mb-6"><i class="fa-solid fa-arrow-left mr-2"></i>Mi cuenta</button>
+        <div class="backbar"><button onclick="openAccount()" class="back-btn"><i class="fa-solid fa-arrow-left-long"></i> Mi cuenta</button><button onclick="showSection('home-view')" class="back-btn alt"><i class="fa-solid fa-house"></i> Inicio</button></div>
         <div class="glass-panel rounded-3xl p-5 md:p-7">
             <h3 class="font-black uppercase tracking-wider text-base mb-1">🛠️ Recargas pendientes</h3>
             <p class="text-xs text-slate-400 mb-4">Verifica el pago y pulsa Confirmar: el cliente recibe su giro y su entrada al torneo del mes.</p>
@@ -751,15 +707,19 @@
         </div>
     </section>
 
-    <footer class="w-full text-center py-10 text-xs text-slate-500 font-medium mt-20 border-t border-slate-900 bg-slate-950/40">
-        <div class="container mx-auto px-4 max-w-6xl">
-            <div class="flex items-center justify-center gap-2 mb-3">
-                <span class="font-black text-sm tracking-widest uppercase text-slate-300">MASTER <span class="text-amber-500">GAME</span></span>
-                <span class="text-slate-700">•</span>
-                <span class="text-[11px] text-slate-400 font-bold">Venezuela</span>
+    <footer class="mt-20 border-t border-white/5 bg-[#04060c]/80 relative z-10">
+        <div class="container mx-auto px-4 max-w-6xl py-12 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="col-span-2 md:col-span-1">
+                <div class="flex items-center gap-3 mb-4"><img src="https://i.pinimg.com/736x/e9/99/70/e999708f0bd3b859ac081fe330be0e7d.jpg" alt="MASTER GAME" class="w-11 h-11 rounded-xl object-cover"><span class="font-display font-black tracking-wider text-sm uppercase">MASTER <span class="text-amber-400">GAME</span></span></div>
+                <p class="text-xs text-slate-400 leading-relaxed mb-4">Recargas de videojuegos, saldo digital y streaming en Venezuela. Precios en Bs., entrega inmediata y soporte 24/7.</p>
+                <a target="_blank" rel="noopener noreferrer" href="https://wa.me/584145956693" class="btn-main !text-[10px]"><svg class="wa-ic" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-1.9c1.9 1 4 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.200 3 16 3zm0 23.300c-2.100 0-4.100-.6-5.800-1.700l-.4-.2-3.900 1.100 1.100-3.800-.3-.4A10.300 10.300 0 0 1 5.600 15.800C5.600 10.100 10.300 5.500 16 5.500s10.400 4.600 10.400 10.300S21.700 26.300 16 26.300zm5.700-7.700c-.3-.2-1.800-.9-2.100-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.300-.5-2.500-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2.100-.4 0-.5-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1.100 1.100-1.100 2.600s1.100 3 1.300 3.200c.2.200 2.200 3.400 5.300 4.700 3.100 1.300 3.100.9 3.600.8.600-.1 1.800-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg> Escríbenos</a>
             </div>
-            &copy; 2026 MASTER GAME. Todos los derechos reservados. <br>
-            <span class="text-[10px] text-slate-600 mt-1 block">Términos, condiciones y marcas comerciales registradas son propiedad de sus respectivos dueños. Operando de forma segura.</span>
+            <div class="fcol"><h5>Productos</h5><button onclick="openStore('free_fire')">Free Fire</button><button onclick="openStore('blood_strike')">Blood Strike</button><button onclick="openStore('roblox')">Roblox</button><button onclick="openStore('cod_mobile')">COD Mobile</button><button onclick="openStore('playstation')">PlayStation</button><button onclick="openStore('zinli_sale')">Saldo Zinli</button></div>
+            <div class="fcol"><h5>Streaming y ayuda</h5><button onclick="openStore('netflix')">Netflix</button><button onclick="openStore('prime_video')">Prime Video</button><button onclick="openStore('disney_plus')">Disney+</button><button onclick="goTo('como')">Cómo comprar</button><button onclick="goTo('torneo')">Torneo mensual</button><button onclick="openAccount()">Mi cuenta</button></div>
+            <div class="fcol"><h5>Pagos y soporte</h5><span class="pay !text-[10px] mb-2"><i class="fa-solid fa-mobile-screen"></i> Pago Móvil</span><span class="pay !text-[10px] mb-2"><i class="fa-solid fa-coins"></i> Binance Pay</span><span class="pay !text-[10px] mb-2"><i class="fa-solid fa-credit-card"></i> Zinli</span><p class="text-[11px] text-slate-500 mt-2 font-semibold">Atención 24/7 · Venezuela 🇻🇪</p></div>
+        </div>
+        <div class="border-t border-white/5 py-6 text-center text-[10px] text-slate-500 font-medium px-4 leading-relaxed">
+            &copy; 2026 MASTER GAME. Todos los derechos reservados.<br>Free Fire, Blood Strike, Roblox, Call of Duty, PlayStation, Zinli, Netflix, Prime Video, Disney+ y demás marcas pertenecen a sus respectivos dueños; MASTER GAME es una tienda independiente sin afiliación oficial. Los precios en Bs. se calculan con la tasa del día.
         </div>
     </footer>
 
@@ -917,7 +877,7 @@
                 title.innerText = "Free Fire";
                 bannerImg.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0wlC_xncTGt-eGqxTL-4xAgWD8OlhmPtV12b5KBtOr3yjAIn_ljL1LvOX&s=10";
                 bannerContainer.classList.remove('hidden');
-                currentActiveBorderClass = 'border-amber-500 bg-amber-500/10 shadow-[0_0_25px_rgba(245,158,11,0.25)]';
+                currentActiveBorderClass = 'border-amber-500 bg-amber-500/10 shadow-[0_0_25px_rgba(184,255,46,0.25)]';
                 iconClass = 'text-amber-400';
             } else if(juego === 'blood_strike') {
                 title.innerText = "Blood Strike";
@@ -1060,7 +1020,7 @@
                 document.getElementById('info-zinli').classList.add('active');
             }
 
-            updateTotalSummary();
+            recalculateAllPrices();
         }
 
         function copyText(texto, btn) {
@@ -1089,6 +1049,7 @@
             const tasaValue = parseFloat(document.getElementById('tasa_cambio').value) || 0;
             document.querySelectorAll('.card-price-render').forEach(el => {
                 const usd = parseFloat(el.getAttribute('data-usd'));
+                if (el.closest('#form-view') && (metodoPagoActual === 'binance' || metodoPagoActual === 'zinli')) { el.innerText = '$' + usd.toFixed(2) + ' USD'; return; }
                 const newBs = (usd * tasaValue).toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
                 el.innerText = newBs + " Bs.";
             });
@@ -1099,23 +1060,31 @@
             const tasaValue = parseFloat(document.getElementById('tasa_cambio').value) || 0;
             const rowFee = document.getElementById('row-fee');
             
+            const usdMode = (metodoPagoActual === 'binance' || metodoPagoActual === 'zinli');
+            const money = usd => usdMode
+                ? '$' + usd.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' USD'
+                : (usd * tasaValue).toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' Bs.';
             const precioBaseBs = selectedPackagePriceUSD * tasaValue;
             let comisionBs = 0;
             let totalBs = precioBaseBs;
+            const conRecargo = (metodoPagoActual === 'zinli' || juegoActual === 'zinli_sale');
+            const totalUsdPago = selectedPackagePriceUSD * (conRecargo ? 1.10 : 1);
+            const lbl = document.getElementById('summary-total-label'); if (lbl) lbl.innerText = usdMode ? 'Total a Pagar (USD $)' : 'Total a Pagar (Bs.)';
+            ['binance','zinli'].forEach(m => { const e = document.getElementById('pay-usd-' + m); if (e) e.innerText = '$' + totalUsdPago.toFixed(2) + ' USD'; });
 
             if (metodoPagoActual === 'zinli' || juegoActual === 'zinli_sale') {
                 comisionBs = precioBaseBs * 0.10;
                 totalBs = precioBaseBs + comisionBs;
                 
-                document.getElementById('summary-fee-price').innerText = "+ " + comisionBs.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " Bs.";
+                document.getElementById('summary-fee-price').innerText = "+ " + money(selectedPackagePriceUSD * 0.10);
                 rowFee.classList.remove('hidden');
             } else {
                 rowFee.classList.add('hidden');
             }
 
             document.getElementById('summary-package-name').innerText = selectedPackageName || "Ninguno";
-            document.getElementById('summary-base-price').innerText = precioBaseBs.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " Bs.";
-            document.getElementById('summary-total-price').innerText = totalBs.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " Bs.";
+            document.getElementById('summary-base-price').innerText = money(selectedPackagePriceUSD);
+            document.getElementById('summary-total-price').innerText = money(totalBs / (tasaValue || 1));
         }
 
         async function verificarIdEnTiempoReal() {
@@ -1339,7 +1308,7 @@
             { v: 500, peso: 0.3 }, { v: 1000, peso: 0.15 }, { v: 5000, peso: 0.05 }
         ]
     };
-    const COLORS = ['#f59e0b','#ea580c','#10b981','#3b82f6','#8b5cf6','#ec4899','#14b8a6','#eab308','#ef4444','#6366f1'];
+    const COLORS = ['#b8ff2e','#19e6a1','#10b981','#3b82f6','#8b5cf6','#ec4899','#14b8a6','#eab308','#ef4444','#6366f1'];
     
     const configured = !FIREBASE_CONFIG.apiKey.startsWith("PEGA");
     let auth, db; if (configured) { const app = initializeApp(FIREBASE_CONFIG); auth = getAuth(app); db = initializeFirestore(app, { experimentalForceLongPolling: true, useFetchStreams: false }); }
@@ -1455,7 +1424,7 @@
             x.save(); x.translate(R, R); x.rotate(a0 + seg / 2); x.textAlign = 'right'; x.fillStyle = '#020617';
             x.font = '900 18px Plus Jakarta Sans, sans-serif'; x.fillText(label(it), R - 22, 6); x.restore();
         });
-        x.beginPath(); x.arc(R, R, 22, 0, 7); x.fillStyle = '#020617'; x.fill(); x.strokeStyle = '#f59e0b'; x.lineWidth = 4; x.stroke();
+        x.beginPath(); x.arc(R, R, 22, 0, 7); x.fillStyle = '#020617'; x.fill(); x.strokeStyle = '#b8ff2e'; x.lineWidth = 4; x.stroke();
     }
     function animateTo(which, idx, n) {
         const c = document.getElementById('wheel-' + which), seg = 360 / n;
@@ -1496,7 +1465,7 @@
 
 
     <!-- Sonidos (generados con Web Audio, no necesitan archivos) -->
-    <button id="sfx-toggle" onclick="sfxToggle()" title="Sonido" class="fixed bottom-4 left-4 z-[90] w-11 h-11 rounded-full bg-slate-900/90 border border-amber-500/40 text-lg hover:scale-110 transition">🔊</button>
+    <button id="sfx-toggle" onclick="sfxToggle()" title="Sonido" class="fixed bottom-24 md:bottom-4 left-4 z-[90] w-11 h-11 rounded-full bg-slate-900/90 border border-amber-500/40 text-lg hover:scale-110 transition">🔊</button>
     <script>
     (function () {
         let ctx = null, on = true;
@@ -1548,5 +1517,38 @@
     })();
     </script>
 
+
+    <script>
+    (function(){
+      const $=id=>document.getElementById(id), rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+      /* splash */
+      const off=()=>{const s=$('splash');if(s){s.classList.add('off');setTimeout(()=>s.remove(),600)}};
+      window.addEventListener('load',()=>setTimeout(off,500));setTimeout(off,2500);
+      /* barra de progreso + volver arriba */
+      addEventListener('scroll',()=>{const d=document.documentElement,m=d.scrollHeight-innerHeight;$('prog').style.width=(m>0?scrollY/m*100:0)+'%';$('totop').classList.toggle('on',scrollY>700)},{passive:true});
+      /* total en la barra móvil de pago */
+      window.addEventListener('DOMContentLoaded',()=>{
+        const mirror=()=>{const t=$('summary-total-price');if(t)$('pb-total').textContent=t.innerText};
+        const _u=window.updateTotalSummary;if(_u)window.updateTotalSummary=function(){_u.apply(this,arguments);mirror()};
+        /* revelado al hacer scroll */
+        const sel='#home-view .sec-head,#home-view .gcard,#home-view .ccard,#home-view .pc,#home-view .step,#home-view .trust,#home-view .faq,#home-view .kpi,#home-view .brandstrip,#home-view #torneo>div,#home-view #collabs>div:nth-child(2)';
+        if(!rm&&'IntersectionObserver' in window){
+          const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);setTimeout(()=>e.target.classList.remove('rv','in'),900)}}),{threshold:.12});
+          document.querySelectorAll(sel).forEach((e,i)=>{e.classList.add('rv');e.style.transitionDelay=(i%4)*70+'ms';io.observe(e)});
+          setTimeout(()=>document.querySelectorAll('.rv').forEach(e=>e.classList.add('in')),4000);
+        }
+        /* contadores animados */
+        const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,to=+el.dataset.count,dec=+el.dataset.dec||0,suf=el.dataset.suf||'',t0=performance.now();
+          const f=t=>{const k=Math.min(1,(t-t0)/1400),v=to*(1-Math.pow(1-k,3));el.textContent=(dec?v.toFixed(dec):Math.round(v).toLocaleString('es-VE'))+suf;if(k<1&&!rm)requestAnimationFrame(f);else el.textContent=(dec?to.toFixed(dec):to.toLocaleString('es-VE'))+suf};requestAnimationFrame(f)}),{threshold:.5});
+        document.querySelectorAll('[data-count]').forEach(e=>co.observe(e));
+        /* luz que sigue al cursor/dedo en tarjetas */
+        document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.gcard,.ccard,.pk');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
+      });
+      /* partículas del hero */
+      const cv=$('fx');if(cv&&!rm){const x=cv.getContext('2d');let W,H,P=[];const rs=()=>{W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;P=Array.from({length:Math.round(W/16)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4,r:Math.random()*1.8+.6}))};
+        const dr=()=>{if(document.hidden||$('home-view').classList.contains('hidden')){requestAnimationFrame(dr);return}x.clearRect(0,0,W,H);P.forEach((a,i)=>{a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;x.fillStyle='rgba(184,255,46,.7)';x.beginPath();x.arc(a.x,a.y,a.r,0,7);x.fill();for(let j=i+1;j<P.length;j++){const b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<90){x.strokeStyle='rgba(184,255,46,'+(.18*(1-d/90))+')';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}});requestAnimationFrame(dr)};
+        addEventListener('resize',rs);setTimeout(()=>{rs();dr()},100)}
+    })();
+    </script>
 </body>
 </html>
